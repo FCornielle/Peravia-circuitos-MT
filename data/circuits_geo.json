@@ -1,0 +1,873 @@
+{
+  "ATLFAM": {
+    "lat": 18.2753833,
+    "lon": -70.3251695,
+    "sectores_total": 1,
+    "sectores_geo": 1,
+    "puntos": [
+      {
+        "sector": "La Famosa",
+        "lat": 18.2753833,
+        "lon": -70.3251695
+      }
+    ]
+  },
+  "BANI101": {
+    "lat": 18.29624452,
+    "lon": -70.30576556,
+    "sectores_total": 19,
+    "sectores_geo": 10,
+    "puntos": [
+      {
+        "sector": "Centro Cultural Perello",
+        "lat": 18.270776,
+        "lon": -70.3080199
+      },
+      {
+        "sector": "Los Laureles",
+        "lat": 18.2777338,
+        "lon": -70.3170073
+      },
+      {
+        "sector": "Escondido",
+        "lat": 18.2792863,
+        "lon": -70.3133308
+      },
+      {
+        "sector": "Paya",
+        "lat": 18.261403,
+        "lon": -70.2970019
+      },
+      {
+        "sector": "Mata Gorda",
+        "lat": 18.2631523,
+        "lon": -70.3223001
+      },
+      {
+        "sector": "Peravia",
+        "lat": 18.2922905,
+        "lon": -70.3229779
+      },
+      {
+        "sector": "Rio Arriba",
+        "lat": 18.3021814,
+        "lon": -70.3133434
+      },
+      {
+        "sector": "Las Yayitas",
+        "lat": 18.4032067,
+        "lon": -70.3405945
+      },
+      {
+        "sector": "Limonal",
+        "lat": 18.3707207,
+        "lon": -70.2779814
+      },
+      {
+        "sector": "La Vereda",
+        "lat": 18.2416945,
+        "lon": -70.2450984
+      }
+    ]
+  },
+  "BANI101A": {
+    "lat": 18.303783274999997,
+    "lon": -70.30657922500001,
+    "sectores_total": 13,
+    "sectores_geo": 8,
+    "puntos": [
+      {
+        "sector": "Los Laureles",
+        "lat": 18.2777338,
+        "lon": -70.3170073
+      },
+      {
+        "sector": "Escondido",
+        "lat": 18.2792863,
+        "lon": -70.3133308
+      },
+      {
+        "sector": "Mata Gorda",
+        "lat": 18.2631523,
+        "lon": -70.3223001
+      },
+      {
+        "sector": "Peravia",
+        "lat": 18.2922905,
+        "lon": -70.3229779
+      },
+      {
+        "sector": "Rio Arriba",
+        "lat": 18.3021814,
+        "lon": -70.3133434
+      },
+      {
+        "sector": "Las Yayitas",
+        "lat": 18.4032067,
+        "lon": -70.3405945
+      },
+      {
+        "sector": "Limonal",
+        "lat": 18.3707207,
+        "lon": -70.2779814
+      },
+      {
+        "sector": "La Vereda",
+        "lat": 18.2416945,
+        "lon": -70.2450984
+      }
+    ]
+  },
+  "BANI102": {
+    "lat": 18.2787413,
+    "lon": -70.335685,
+    "sectores_total": 16,
+    "sectores_geo": 7,
+    "puntos": [
+      {
+        "sector": "Santa Cruz",
+        "lat": 18.2878676,
+        "lon": -70.3471825
+      },
+      {
+        "sector": "Brisas del Canal",
+        "lat": 18.2692589,
+        "lon": -70.3276709
+      },
+      {
+        "sector": "Felix María del Monte",
+        "lat": 18.2883328,
+        "lon": -70.3380911
+      },
+      {
+        "sector": "Valera Guzmán",
+        "lat": 18.2640044,
+        "lon": -70.3272978
+      },
+      {
+        "sector": "BHD",
+        "lat": 18.2797004,
+        "lon": -70.3310232
+      },
+      {
+        "sector": "Santa Rosa",
+        "lat": 18.2907022,
+        "lon": -70.3460602
+      },
+      {
+        "sector": "Las Marías",
+        "lat": 18.2713228,
+        "lon": -70.3324693
+      }
+    ]
+  },
+  "BANI102A": {
+    "lat": 18.2554623,
+    "lon": -70.3344813,
+    "sectores_total": 2,
+    "sectores_geo": 1,
+    "puntos": [
+      {
+        "sector": "Boca Canasta",
+        "lat": 18.2554623,
+        "lon": -70.3344813
+      }
+    ]
+  },
+  "BANI102B": {
+    "lat": 18.28950485,
+    "lon": -70.3401834,
+    "sectores_total": 5,
+    "sectores_geo": 2,
+    "puntos": [
+      {
+        "sector": "Santa Cruz",
+        "lat": 18.2878676,
+        "lon": -70.3471825
+      },
+      {
+        "sector": "Pueblo Nuevo",
+        "lat": 18.2911421,
+        "lon": -70.3331843
+      }
+    ]
+  },
+  "BANI103": {
+    "lat": 18.264375016666666,
+    "lon": -70.33185483333334,
+    "sectores_total": 10,
+    "sectores_geo": 6,
+    "puntos": [
+      {
+        "sector": "Santa Rosa",
+        "lat": 18.2907022,
+        "lon": -70.3460602
+      },
+      {
+        "sector": "Brisas del Canal",
+        "lat": 18.2692589,
+        "lon": -70.3276709
+      },
+      {
+        "sector": "BHD",
+        "lat": 18.2797004,
+        "lon": -70.3310232
+      },
+      {
+        "sector": "Valera Guzmán",
+        "lat": 18.2640044,
+        "lon": -70.3272978
+      },
+      {
+        "sector": "Boca Canasta",
+        "lat": 18.2554623,
+        "lon": -70.3344813
+      },
+      {
+        "sector": "Los Almendros",
+        "lat": 18.2271219,
+        "lon": -70.3245956
+      }
+    ]
+  },
+  "BANI103A": {
+    "lat": 18.2606095,
+    "lon": -70.3326512,
+    "sectores_total": 5,
+    "sectores_geo": 3,
+    "puntos": [
+      {
+        "sector": "Santa Rosa",
+        "lat": 18.2907022,
+        "lon": -70.3460602
+      },
+      {
+        "sector": "Valera Guzmán",
+        "lat": 18.2640044,
+        "lon": -70.3272978
+      },
+      {
+        "sector": "Los Almendros",
+        "lat": 18.2271219,
+        "lon": -70.3245956
+      }
+    ]
+  },
+  "BANI103B": {
+    "lat": 18.2575751,
+    "lon": -70.33967365,
+    "sectores_total": 3,
+    "sectores_geo": 2,
+    "puntos": [
+      {
+        "sector": "Boca Canasta",
+        "lat": 18.2554623,
+        "lon": -70.3344813
+      },
+      {
+        "sector": "El Llano",
+        "lat": 18.2596879,
+        "lon": -70.344866
+      }
+    ]
+  },
+  "BANI401": {
+    "lat": null,
+    "lon": null,
+    "sectores_total": 0,
+    "sectores_geo": 0,
+    "puntos": []
+  },
+  "BANI401A": {
+    "lat": 18.28950485,
+    "lon": -70.3401834,
+    "sectores_total": 3,
+    "sectores_geo": 2,
+    "puntos": [
+      {
+        "sector": "Pueblo Nuevo",
+        "lat": 18.2911421,
+        "lon": -70.3331843
+      },
+      {
+        "sector": "Santa Cruz de Bani",
+        "lat": 18.2878676,
+        "lon": -70.3471825
+      }
+    ]
+  },
+  "BANI401B": {
+    "lat": 18.2596086,
+    "lon": -70.29234819999999,
+    "sectores_total": 3,
+    "sectores_geo": 2,
+    "puntos": [
+      {
+        "sector": "Capotillo",
+        "lat": 18.2800838,
+        "lon": -70.3688451
+      },
+      {
+        "sector": "Las Mercedes",
+        "lat": 18.2391334,
+        "lon": -70.2158513
+      }
+    ]
+  },
+  "BANI403": {
+    "lat": 18.277094633333334,
+    "lon": -70.33540013333334,
+    "sectores_total": 7,
+    "sectores_geo": 3,
+    "puntos": [
+      {
+        "sector": "Brisas del Canal",
+        "lat": 18.2692589,
+        "lon": -70.3276709
+      },
+      {
+        "sector": "Las Marías",
+        "lat": 18.2713228,
+        "lon": -70.3324693
+      },
+      {
+        "sector": "Santa Rosa",
+        "lat": 18.2907022,
+        "lon": -70.3460602
+      }
+    ]
+  },
+  "BANI403A": {
+    "lat": 18.2554623,
+    "lon": -70.3344813,
+    "sectores_total": 2,
+    "sectores_geo": 1,
+    "puntos": [
+      {
+        "sector": "Boca Canasta",
+        "lat": 18.2554623,
+        "lon": -70.3344813
+      }
+    ]
+  },
+  "BANI403B": {
+    "lat": 18.2907022,
+    "lon": -70.3460602,
+    "sectores_total": 1,
+    "sectores_geo": 1,
+    "puntos": [
+      {
+        "sector": "Santa Rosa",
+        "lat": 18.2907022,
+        "lon": -70.3460602
+      }
+    ]
+  },
+  "BANI403C": {
+    "lat": 18.2271219,
+    "lon": -70.3245956,
+    "sectores_total": 2,
+    "sectores_geo": 1,
+    "puntos": [
+      {
+        "sector": "Los Almendros",
+        "lat": 18.2271219,
+        "lon": -70.3245956
+      }
+    ]
+  },
+  "BANP101": {
+    "lat": 18.264809566666667,
+    "lon": -70.29563236666667,
+    "sectores_total": 9,
+    "sectores_geo": 3,
+    "puntos": [
+      {
+        "sector": "30 de Mayo",
+        "lat": 18.2780064,
+        "lon": -70.3395654
+      },
+      {
+        "sector": "las Mercedes",
+        "lat": 18.2391334,
+        "lon": -70.2158513
+      },
+      {
+        "sector": "16 de Agosto",
+        "lat": 18.2772889,
+        "lon": -70.3314804
+      }
+    ]
+  },
+  "BANP102": {
+    "lat": 18.3078517125,
+    "lon": -70.3311699375,
+    "sectores_total": 12,
+    "sectores_geo": 8,
+    "puntos": [
+      {
+        "sector": "Pueblo Nuevo",
+        "lat": 18.2911421,
+        "lon": -70.3331843
+      },
+      {
+        "sector": "Máximo Gomez",
+        "lat": 18.3912368,
+        "lon": -70.267559
+      },
+      {
+        "sector": "El Maní",
+        "lat": 18.2952371,
+        "lon": -70.3473535
+      },
+      {
+        "sector": "La Montería",
+        "lat": 18.2965461,
+        "lon": -70.3387582
+      },
+      {
+        "sector": "La Saona",
+        "lat": 18.2963338,
+        "lon": -70.3431386
+      },
+      {
+        "sector": "Los Cajuilitos",
+        "lat": 18.2852054,
+        "lon": -70.3370513
+      },
+      {
+        "sector": "El Fundo",
+        "lat": 18.2903817,
+        "lon": -70.3384189
+      },
+      {
+        "sector": "Villa Guera",
+        "lat": 18.3167307,
+        "lon": -70.3438957
+      }
+    ]
+  },
+  "BANP103": {
+    "lat": 18.274890674999998,
+    "lon": -70.384767075,
+    "sectores_total": 8,
+    "sectores_geo": 4,
+    "puntos": [
+      {
+        "sector": "Cañafistol",
+        "lat": 18.2796261,
+        "lon": -70.3682889
+      },
+      {
+        "sector": "Galeón",
+        "lat": 18.3195808,
+        "lon": -70.4122861
+      },
+      {
+        "sector": "Sombrero",
+        "lat": 18.257425,
+        "lon": -70.3616714
+      },
+      {
+        "sector": "Los Jobos",
+        "lat": 18.2429308,
+        "lon": -70.3968219
+      }
+    ]
+  },
+  "BANP104": {
+    "lat": 18.262321580000002,
+    "lon": -70.38757183999999,
+    "sectores_total": 20,
+    "sectores_geo": 5,
+    "puntos": [
+      {
+        "sector": "Zona Franca Bani",
+        "lat": 18.2570826,
+        "lon": -70.404475
+      },
+      {
+        "sector": "Santa Elena",
+        "lat": 18.2853444,
+        "lon": -70.3217167
+      },
+      {
+        "sector": "San José",
+        "lat": 18.2343075,
+        "lon": -70.4708598
+      },
+      {
+        "sector": "Peravia",
+        "lat": 18.2922905,
+        "lon": -70.3229779
+      },
+      {
+        "sector": "Matanzas",
+        "lat": 18.2425829,
+        "lon": -70.4178298
+      }
+    ]
+  },
+  "BANP104A": {
+    "lat": 18.2575751,
+    "lon": -70.33967365,
+    "sectores_total": 2,
+    "sectores_geo": 2,
+    "puntos": [
+      {
+        "sector": "El Llano",
+        "lat": 18.2596879,
+        "lon": -70.344866
+      },
+      {
+        "sector": "Boca Canasta",
+        "lat": 18.2554623,
+        "lon": -70.3344813
+      }
+    ]
+  },
+  "BANP104B": {
+    "lat": 18.2425829,
+    "lon": -70.4178298,
+    "sectores_total": 2,
+    "sectores_geo": 1,
+    "puntos": [
+      {
+        "sector": "Matanzas",
+        "lat": 18.2425829,
+        "lon": -70.4178298
+      }
+    ]
+  },
+  "BMAT402": {
+    "lat": 18.2668319,
+    "lon": -70.32869875,
+    "sectores_total": 5,
+    "sectores_geo": 4,
+    "puntos": [
+      {
+        "sector": "El Llano",
+        "lat": 18.2596879,
+        "lon": -70.344866
+      },
+      {
+        "sector": "Matagorda",
+        "lat": 18.266833,
+        "lon": -70.313731
+      },
+      {
+        "sector": "Boca Canasta",
+        "lat": 18.2554623,
+        "lon": -70.3344813
+      },
+      {
+        "sector": "Santa Elena",
+        "lat": 18.2853444,
+        "lon": -70.3217167
+      }
+    ]
+  },
+  "BMAT402A": {
+    "lat": 18.2596879,
+    "lon": -70.344866,
+    "sectores_total": 3,
+    "sectores_geo": 1,
+    "puntos": [
+      {
+        "sector": "El Llano",
+        "lat": 18.2596879,
+        "lon": -70.344866
+      }
+    ]
+  },
+  "CALB101": {
+    "lat": 18.214291766666665,
+    "lon": -70.52984283333335,
+    "sectores_total": 4,
+    "sectores_geo": 3,
+    "puntos": [
+      {
+        "sector": "Base Naval Las Calderas",
+        "lat": 18.2161041,
+        "lon": -70.5126809
+      },
+      {
+        "sector": "Carretera Salinas",
+        "lat": 18.2135849,
+        "lon": -70.5276907
+      },
+      {
+        "sector": "Salinas de Baní",
+        "lat": 18.2131863,
+        "lon": -70.5491569
+      }
+    ]
+  },
+  "CALB101A": {
+    "lat": null,
+    "lon": null,
+    "sectores_total": 2,
+    "sectores_geo": 0,
+    "puntos": []
+  },
+  "CALB101MA": {
+    "lat": null,
+    "lon": null,
+    "sectores_total": 0,
+    "sectores_geo": 0,
+    "puntos": []
+  },
+  "CALB102": {
+    "lat": 18.264363250000002,
+    "lon": -70.47664669999999,
+    "sectores_total": 10,
+    "sectores_geo": 4,
+    "puntos": [
+      {
+        "sector": "Principal",
+        "lat": 18.2414741,
+        "lon": -70.4015209
+      },
+      {
+        "sector": "Villa Fundacion",
+        "lat": 18.280485,
+        "lon": -70.4947373
+      },
+      {
+        "sector": "Sabana Buey",
+        "lat": 18.2743138,
+        "lon": -70.5244003
+      },
+      {
+        "sector": "Palmar de Ocoa",
+        "lat": 18.2611801,
+        "lon": -70.4859283
+      }
+    ]
+  },
+  "CALD401": {
+    "lat": 18.2414741,
+    "lon": -70.4015209,
+    "sectores_total": 6,
+    "sectores_geo": 1,
+    "puntos": [
+      {
+        "sector": "Principal",
+        "lat": 18.2414741,
+        "lon": -70.4015209
+      }
+    ]
+  },
+  "CALD402": {
+    "lat": 18.2414741,
+    "lon": -70.4015209,
+    "sectores_total": 4,
+    "sectores_geo": 1,
+    "puntos": [
+      {
+        "sector": "Principal",
+        "lat": 18.2414741,
+        "lon": -70.4015209
+      }
+    ]
+  },
+  "COCO401": {
+    "lat": 18.373664825,
+    "lon": -70.48105460000001,
+    "sectores_total": 5,
+    "sectores_geo": 4,
+    "puntos": [
+      {
+        "sector": "Cruce de Ocoa",
+        "lat": 18.3525442,
+        "lon": -70.4706262
+      },
+      {
+        "sector": "Las Carreras",
+        "lat": 18.3605326,
+        "lon": -70.4851649
+      },
+      {
+        "sector": "Los Ranchitos",
+        "lat": 18.426806,
+        "lon": -70.4778683
+      },
+      {
+        "sector": "Los Pilones",
+        "lat": 18.3547765,
+        "lon": -70.490559
+      }
+    ]
+  },
+  "COCO501": {
+    "lat": 18.373664825,
+    "lon": -70.48105460000001,
+    "sectores_total": 5,
+    "sectores_geo": 4,
+    "puntos": [
+      {
+        "sector": "Cruce de Ocoa",
+        "lat": 18.3525442,
+        "lon": -70.4706262
+      },
+      {
+        "sector": "Las Carreras",
+        "lat": 18.3605326,
+        "lon": -70.4851649
+      },
+      {
+        "sector": "Los Ranchitos",
+        "lat": 18.426806,
+        "lon": -70.4778683
+      },
+      {
+        "sector": "Los Pilones",
+        "lat": 18.3547765,
+        "lon": -70.490559
+      }
+    ]
+  },
+  "MTAN101": {
+    "lat": 18.23500755,
+    "lon": -70.45486635,
+    "sectores_total": 2,
+    "sectores_geo": 2,
+    "puntos": [
+      {
+        "sector": "Los Tumbaos",
+        "lat": 18.2378771,
+        "lon": -70.4492959
+      },
+      {
+        "sector": "Quija Quieta",
+        "lat": 18.232138,
+        "lon": -70.4604368
+      }
+    ]
+  },
+  "PIZA101": {
+    "lat": 18.255857233333334,
+    "lon": -70.19582213333332,
+    "sectores_total": 5,
+    "sectores_geo": 3,
+    "puntos": [
+      {
+        "sector": "Nizao",
+        "lat": 18.26903,
+        "lon": -70.2103035
+      },
+      {
+        "sector": "Don Gregorio de Nizao",
+        "lat": 18.2438307,
+        "lon": -70.200234
+      },
+      {
+        "sector": "Juan Baron",
+        "lat": 18.254711,
+        "lon": -70.1769289
+      }
+    ]
+  },
+  "PIZA101A": {
+    "lat": 18.254711,
+    "lon": -70.1769289,
+    "sectores_total": 1,
+    "sectores_geo": 1,
+    "puntos": [
+      {
+        "sector": "Juan Barón",
+        "lat": 18.254711,
+        "lon": -70.1769289
+      }
+    ]
+  },
+  "PIZA101MA": {
+    "lat": null,
+    "lon": null,
+    "sectores_total": 0,
+    "sectores_geo": 0,
+    "puntos": []
+  },
+  "PIZA102": {
+    "lat": 18.284058633333334,
+    "lon": -70.24176303333333,
+    "sectores_total": 9,
+    "sectores_geo": 3,
+    "puntos": [
+      {
+        "sector": "Catalina",
+        "lat": 18.2725851,
+        "lon": -70.2387031
+      },
+      {
+        "sector": "Carretón",
+        "lat": 18.2824757,
+        "lon": -70.259405
+      },
+      {
+        "sector": "Pizarrete",
+        "lat": 18.2971151,
+        "lon": -70.227181
+      }
+    ]
+  },
+  "PIZA102A": {
+    "lat": null,
+    "lon": null,
+    "sectores_total": 0,
+    "sectores_geo": 0,
+    "puntos": []
+  },
+  "PIZA102MA": {
+    "lat": null,
+    "lon": null,
+    "sectores_total": 0,
+    "sectores_geo": 0,
+    "puntos": []
+  },
+  "VALD901": {
+    "lat": null,
+    "lon": null,
+    "sectores_total": 2,
+    "sectores_geo": 0,
+    "puntos": []
+  },
+  "YAGU102C": {
+    "lat": 18.27958045,
+    "lon": -70.206486,
+    "sectores_total": 3,
+    "sectores_geo": 2,
+    "puntos": [
+      {
+        "sector": "Santana",
+        "lat": 18.2787079,
+        "lon": -70.2088802
+      },
+      {
+        "sector": "Lucas Díaz",
+        "lat": 18.280453,
+        "lon": -70.2040918
+      }
+    ]
+  },
+  "YAGU103": {
+    "lat": null,
+    "lon": null,
+    "sectores_total": 0,
+    "sectores_geo": 0,
+    "puntos": []
+  },
+  "YAGU103A": {
+    "lat": 18.2922905,
+    "lon": -70.3229779,
+    "sectores_total": 1,
+    "sectores_geo": 1,
+    "puntos": [
+      {
+        "sector": "NA",
+        "lat": 18.2922905,
+        "lon": -70.3229779
+      }
+    ]
+  }
+}
