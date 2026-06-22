@@ -1,0 +1,111 @@
+:root {
+  --blue: #0b66c3;
+  --blue-d: #084e95;
+  --bg: #eef2f6;
+  --panel: #ffffff;
+  --ink: #1d2733;
+  --muted: #6b7888;
+  --line: #dde4ec;
+  --red: #b3122a;
+}
+
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; }
+body {
+  font-family: "Segoe UI", Roboto, system-ui, sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+  display: flex;
+  flex-direction: column;
+}
+
+/* ---------- Topbar ---------- */
+#topbar {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 16px; padding: 10px 18px;
+  background: linear-gradient(90deg, var(--blue-d), var(--blue));
+  color: #fff; box-shadow: 0 2px 8px rgba(0,0,0,.18); z-index: 10;
+}
+.brand { display: flex; align-items: center; gap: 12px; }
+.logo {
+  display: grid; place-items: center;
+  width: 40px; height: 40px; border-radius: 9px;
+  background: #ffd23f; color: #1d2733; font-weight: 800; font-size: 16px;
+}
+#topbar h1 { margin: 0; font-size: 17px; font-weight: 700; }
+#topbar p { margin: 2px 0 0; font-size: 12px; opacity: .85; }
+.stats { display: flex; gap: 18px; }
+.stat { text-align: center; }
+.stat b { display: block; font-size: 18px; line-height: 1.1; }
+.stat span { font-size: 11px; opacity: .85; }
+
+/* ---------- Layout ---------- */
+#layout { flex: 1; display: flex; min-height: 0; }
+#sidebar {
+  width: 372px; flex-shrink: 0; background: var(--bg);
+  display: flex; flex-direction: column; gap: 12px;
+  padding: 12px; overflow: hidden;
+}
+#map { flex: 1; min-width: 0; }
+
+.panel {
+  background: var(--panel); border: 1px solid var(--line);
+  border-radius: 12px; padding: 14px; box-shadow: 0 1px 3px rgba(20,30,50,.05);
+}
+.panel.grow { flex: 1; display: flex; flex-direction: column; min-height: 0; }
+.panel-head { display: flex; align-items: baseline; justify-content: space-between; }
+.panel h2 { margin: 0; font-size: 14px; }
+.hint { font-size: 11px; color: var(--muted); margin: 4px 0 10px; }
+.muted { color: var(--muted); font-size: 12px; }
+
+.ctl-label { display: block; font-size: 12px; font-weight: 600; margin-bottom: 6px; color: var(--muted); }
+select, input[type="search"] {
+  width: 100%; padding: 9px 10px; border: 1px solid var(--line);
+  border-radius: 8px; font-size: 13px; background: #fff; color: var(--ink);
+}
+select { margin-bottom: 10px; }
+input[type="search"] { margin-top: 10px; }
+.check { display: flex; align-items: center; gap: 8px; font-size: 12.5px; margin: 6px 0; cursor: pointer; }
+
+/* ---------- Legend ---------- */
+.legend { margin-top: 12px; }
+.legend .bar { height: 12px; border-radius: 6px; margin: 6px 0 4px; }
+.legend .scale { display: flex; justify-content: space-between; font-size: 11px; color: var(--muted); }
+.legend .ttl { font-size: 11px; font-weight: 600; color: var(--muted); }
+
+/* ---------- Ranking ---------- */
+.ranking { list-style: none; margin: 0; padding: 0; overflow-y: auto; flex: 1; }
+.rank-item {
+  display: grid; grid-template-columns: 30px 1fr auto; gap: 8px; align-items: center;
+  padding: 9px 8px; border-radius: 9px; cursor: pointer; border: 1px solid transparent;
+}
+.rank-item:hover { background: #f3f7fb; border-color: var(--line); }
+.rank-pos { font-weight: 700; color: var(--muted); text-align: center; }
+.rank-id { font-weight: 700; font-size: 13px; }
+.rank-sub { font-size: 11px; color: var(--muted); }
+.rank-score {
+  font-weight: 800; font-size: 14px; padding: 3px 9px; border-radius: 20px;
+  color: #fff; min-width: 42px; text-align: center;
+}
+.badge-old { font-size: 10px; color: #9a6a00; background: #fff3d6;
+  padding: 1px 6px; border-radius: 10px; margin-left: 6px; }
+
+/* ---------- Popup ---------- */
+.cpop h3 { margin: 0 0 2px; font-size: 15px; color: var(--blue-d); }
+.cpop .sub { font-size: 11px; color: var(--muted); margin-bottom: 8px; }
+.cpop table { border-collapse: collapse; width: 100%; font-size: 12px; }
+.cpop td { padding: 2px 0; }
+.cpop td.k { color: var(--muted); padding-right: 10px; }
+.cpop td.v { text-align: right; font-weight: 600; }
+.cpop .spark { margin: 8px 0 4px; }
+.cpop .sectores { font-size: 11px; color: var(--muted); margin-top: 8px; line-height: 1.35; }
+.cpop a { color: var(--blue); font-size: 11px; }
+.conf-low { color: #b3122a; font-weight: 600; }
+
+/* ---------- Loading ---------- */
+#loading {
+  position: fixed; inset: 0; display: grid; place-items: center;
+  background: var(--bg); font-size: 15px; color: var(--muted); z-index: 50;
+}
+#loading.hidden { display: none; }
+.leaflet-container { background: #aadaff; }

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Circuitos MT - Peravia</title>
+  <link rel="stylesheet" href="vendor/leaflet.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header id="topbar">
+    <div class="brand">
+      <span class="logo">PV</span>
+      <div>
+        <h1>Circuitos de Distribucion - Peravia</h1>
+        <p>Idoneidad para planta fotovoltaica &middot; EdeSur &middot; fuente CUED</p>
+      </div>
+    </div>
+    <div id="stats" class="stats"></div>
+  </header>
+
+  <main id="layout">
+    <aside id="sidebar">
+      <section class="panel">
+        <label class="ctl-label" for="metric">Colorear el mapa por</label>
+        <select id="metric">
+          <option value="energia_suministrada">Energia suministrada (GWh)</option>
+          <option value="score_pv">Score de idoneidad PV</option>
+          <option value="pct_perdida">% Perdida</option>
+          <option value="pct_servicio">% Servicio</option>
+        </select>
+
+        <label class="check"><input type="checkbox" id="recent" checked />
+          Solo circuitos con datos recientes (&le;18 meses)</label>
+        <label class="check"><input type="checkbox" id="showMuni" checked />
+          Mostrar coropletico municipal</label>
+
+        <input type="search" id="search" placeholder="Buscar circuito (ej. BANP102)" />
+        <div id="legend" class="legend"></div>
+      </section>
+
+      <section class="panel grow">
+        <div class="panel-head">
+          <h2>Ranking de candidatos</h2>
+          <span id="rankCount" class="muted"></span>
+        </div>
+        <p class="hint">Mayor demanda + mayores perdidas + peor servicio &rarr; mejor candidato.</p>
+        <ul id="ranking" class="ranking"></ul>
+      </section>
+    </aside>
+
+    <div id="map"></div>
+  </main>
+
+  <div id="loading">Cargando datos&hellip;</div>
+
+  <script src="vendor/leaflet.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
