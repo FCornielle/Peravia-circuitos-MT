@@ -76,8 +76,22 @@ def build_serie(raw):
         registro = {"clasificacion": _at(metricas.get("clasificacion"), i)}
         for key in NUMERIC_METRICS:
             registro[key] = to_num(_at(metricas.get(key), i))
+        # Demanda promedio (potencia media) = energia / horas del mes.
+        # GWh / h = GW -> *1000 = MW.
+        e = registro.get("energia_suministrada")
+        h = horas_del_mes(mes)
+        registro["demanda_mw"] = round(e * 1000.0 / h, 3) if (e and h) else None
         serie[mes] = registro
     return meses, serie
+
+
+def horas_del_mes(mes):
+    """Horas reales del mes (dias * 24), respetando anios bisiestos."""
+    pm = parse_mes(mes)
+    if not pm:
+        return None
+    import calendar
+    return calendar.monthrange(pm[0], pm[1])[1] * 24
 
 
 def _at(lst, i):

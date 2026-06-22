@@ -68,7 +68,8 @@
           "energia_cobrada": 0.5,
           "pct_servicio": 0.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         },
         "Dic25": {
           "clasificacion": "A",
@@ -80,7 +81,8 @@
           "energia_cobrada": 0.33,
           "pct_servicio": 100.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": 0.659
         },
         "Nov25": {
           "clasificacion": "A",
@@ -92,7 +94,8 @@
           "energia_cobrada": 0.3,
           "pct_servicio": 99.55,
           "pct_sin_servicio": 0.45,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": 0.444
         },
         "Oct25": {
           "clasificacion": "A",
@@ -104,7 +107,8 @@
           "energia_cobrada": 0.18,
           "pct_servicio": 99.97,
           "pct_sin_servicio": 0.03,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": 0.39
         },
         "Sep25": {
           "clasificacion": "A",
@@ -116,7 +120,8 @@
           "energia_cobrada": 0.28,
           "pct_servicio": 99.74,
           "pct_sin_servicio": 0.26,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": 0.194
         },
         "Ago25": {
           "clasificacion": "A",
@@ -128,7 +133,8 @@
           "energia_cobrada": 0.29,
           "pct_servicio": 99.62,
           "pct_sin_servicio": 0.38,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": 0.349
         },
         "Jul25": {
           "clasificacion": "A",
@@ -140,7 +146,8 @@
           "energia_cobrada": 0.32,
           "pct_servicio": 99.9,
           "pct_sin_servicio": 0.1,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": 0.363
         },
         "Jun25": {
           "clasificacion": "A",
@@ -152,7 +159,8 @@
           "energia_cobrada": 0.4,
           "pct_servicio": 99.78,
           "pct_sin_servicio": 0.22,
-          "interrupcion_programada": 4.0
+          "interrupcion_programada": 4.0,
+          "demanda_mw": 0.417
         },
         "May25": {
           "clasificacion": "A",
@@ -164,7 +172,8 @@
           "energia_cobrada": 0.4,
           "pct_servicio": 99.93,
           "pct_sin_servicio": 0.07,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": 0.511
         },
         "Abr25": {
           "clasificacion": "A",
@@ -176,7 +185,8 @@
           "energia_cobrada": 0.65,
           "pct_servicio": 100.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": 0.514
         },
         "Mar25": {
           "clasificacion": "A",
@@ -188,7 +198,8 @@
           "energia_cobrada": 0.66,
           "pct_servicio": 99.71,
           "pct_sin_servicio": 0.29,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": 0.86
         },
         "Feb25": {
           "clasificacion": "A",
@@ -200,7 +211,8 @@
           "energia_cobrada": 0.36,
           "pct_servicio": 99.91,
           "pct_sin_servicio": 0.09,
-          "interrupcion_programada": 4.0
+          "interrupcion_programada": 4.0,
+          "demanda_mw": 0.982
         }
       },
       "score_pv": 27.7
@@ -269,7 +281,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 96.57,
           "pct_sin_servicio": 3.43,
-          "interrupcion_programada": 12.0
+          "interrupcion_programada": 12.0,
+          "demanda_mw": null
         },
         "Abr26": {
           "clasificacion": "D",
@@ -281,7 +294,8 @@
           "energia_cobrada": 1.09,
           "pct_servicio": 96.57,
           "pct_sin_servicio": 3.43,
-          "interrupcion_programada": 12.0
+          "interrupcion_programada": 12.0,
+          "demanda_mw": 2.514
         },
         "Mar26": {
           "clasificacion": "D",
@@ -293,7 +307,8 @@
           "energia_cobrada": 1.15,
           "pct_servicio": 98.54,
           "pct_sin_servicio": 1.46,
-          "interrupcion_programada": 3.0
+          "interrupcion_programada": 3.0,
+          "demanda_mw": 2.513
         },
         "Feb26": {
           "clasificacion": "D",
@@ -305,7 +320,8 @@
           "energia_cobrada": 1.1,
           "pct_servicio": 98.31,
           "pct_sin_servicio": 1.69,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": 2.292
         },
         "Ene26": {
           "clasificacion": "D",
@@ -317,7 +333,8 @@
           "energia_cobrada": 1.14,
           "pct_servicio": 98.86,
           "pct_sin_servicio": 1.14,
-          "interrupcion_programada": 4.0
+          "interrupcion_programada": 4.0,
+          "demanda_mw": 2.339
         },
         "Dic25": {
           "clasificacion": "D",
@@ -329,7 +346,8 @@
           "energia_cobrada": 1.2,
           "pct_servicio": 97.99,
           "pct_sin_servicio": 2.01,
-          "interrupcion_programada": 12.0
+          "interrupcion_programada": 12.0,
+          "demanda_mw": 2.406
         },
         "Nov25": {
           "clasificacion": "D",
@@ -341,7 +359,8 @@
           "energia_cobrada": 1.24,
           "pct_servicio": 97.2,
           "pct_sin_servicio": 2.8,
-          "interrupcion_programada": 12.0
+          "interrupcion_programada": 12.0,
+          "demanda_mw": 2.5
         },
         "Oct25": {
           "clasificacion": "D",
@@ -353,7 +372,8 @@
           "energia_cobrada": 1.17,
           "pct_servicio": 95.97,
           "pct_sin_servicio": 4.03,
-          "interrupcion_programada": 15.0
+          "interrupcion_programada": 15.0,
+          "demanda_mw": 2.567
         },
         "Sep25": {
           "clasificacion": "D",
@@ -365,7 +385,8 @@
           "energia_cobrada": 1.31,
           "pct_servicio": 96.07,
           "pct_sin_servicio": 3.93,
-          "interrupcion_programada": 16.0
+          "interrupcion_programada": 16.0,
+          "demanda_mw": 2.958
         },
         "Ago25": {
           "clasificacion": "D",
@@ -377,7 +398,8 @@
           "energia_cobrada": 1.22,
           "pct_servicio": 95.37,
           "pct_sin_servicio": 4.63,
-          "interrupcion_programada": 8.0
+          "interrupcion_programada": 8.0,
+          "demanda_mw": 2.984
         },
         "Jul25": {
           "clasificacion": "D",
@@ -389,7 +411,8 @@
           "energia_cobrada": 1.18,
           "pct_servicio": 97.11,
           "pct_sin_servicio": 2.89,
-          "interrupcion_programada": 13.0
+          "interrupcion_programada": 13.0,
+          "demanda_mw": 2.93
         },
         "Jun25": {
           "clasificacion": "A",
@@ -401,7 +424,8 @@
           "energia_cobrada": 1.06,
           "pct_servicio": 97.27,
           "pct_sin_servicio": 2.73,
-          "interrupcion_programada": 11.0
+          "interrupcion_programada": 11.0,
+          "demanda_mw": 2.639
         }
       },
       "score_pv": 44.8
@@ -464,7 +488,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 93.65,
           "pct_sin_servicio": 6.35,
-          "interrupcion_programada": 10.0
+          "interrupcion_programada": 10.0,
+          "demanda_mw": null
         },
         "Abr26": {
           "clasificacion": "D",
@@ -476,7 +501,8 @@
           "energia_cobrada": 0.67,
           "pct_servicio": 93.65,
           "pct_sin_servicio": 6.35,
-          "interrupcion_programada": 10.0
+          "interrupcion_programada": 10.0,
+          "demanda_mw": 3.125
         },
         "Mar26": {
           "clasificacion": "D",
@@ -488,7 +514,8 @@
           "energia_cobrada": 0.73,
           "pct_servicio": 94.75,
           "pct_sin_servicio": 5.25,
-          "interrupcion_programada": 16.0
+          "interrupcion_programada": 16.0,
+          "demanda_mw": 2.823
         },
         "Feb26": {
           "clasificacion": "D",
@@ -500,7 +527,8 @@
           "energia_cobrada": 0.64,
           "pct_servicio": 93.66,
           "pct_sin_servicio": 6.34,
-          "interrupcion_programada": 16.0
+          "interrupcion_programada": 16.0,
+          "demanda_mw": 3.14
         },
         "Ene26": {
           "clasificacion": "D",
@@ -512,7 +540,8 @@
           "energia_cobrada": 0.9,
           "pct_servicio": 95.74,
           "pct_sin_servicio": 4.26,
-          "interrupcion_programada": 8.0
+          "interrupcion_programada": 8.0,
+          "demanda_mw": 3.105
         },
         "Dic25": {
           "clasificacion": "D",
@@ -524,7 +553,8 @@
           "energia_cobrada": 0.9,
           "pct_servicio": 95.57,
           "pct_sin_servicio": 4.43,
-          "interrupcion_programada": 6.0
+          "interrupcion_programada": 6.0,
+          "demanda_mw": 3.293
         },
         "Nov25": {
           "clasificacion": "D",
@@ -536,7 +566,8 @@
           "energia_cobrada": 0.9,
           "pct_servicio": 94.36,
           "pct_sin_servicio": 5.64,
-          "interrupcion_programada": 4.0
+          "interrupcion_programada": 4.0,
+          "demanda_mw": 3.361
         },
         "Oct25": {
           "clasificacion": "D",
@@ -548,7 +579,8 @@
           "energia_cobrada": 0.77,
           "pct_servicio": 93.09,
           "pct_sin_servicio": 6.91,
-          "interrupcion_programada": 10.0
+          "interrupcion_programada": 10.0,
+          "demanda_mw": 3.454
         },
         "Sep25": {
           "clasificacion": "D",
@@ -560,7 +592,8 @@
           "energia_cobrada": 0.96,
           "pct_servicio": 93.93,
           "pct_sin_servicio": 6.07,
-          "interrupcion_programada": 4.0
+          "interrupcion_programada": 4.0,
+          "demanda_mw": 3.917
         },
         "Ago25": {
           "clasificacion": "D",
@@ -572,7 +605,8 @@
           "energia_cobrada": 0.88,
           "pct_servicio": 93.35,
           "pct_sin_servicio": 6.65,
-          "interrupcion_programada": 4.0
+          "interrupcion_programada": 4.0,
+          "demanda_mw": 4.113
         },
         "Jul25": {
           "clasificacion": "D",
@@ -584,7 +618,8 @@
           "energia_cobrada": 0.9,
           "pct_servicio": 94.15,
           "pct_sin_servicio": 5.85,
-          "interrupcion_programada": 8.0
+          "interrupcion_programada": 8.0,
+          "demanda_mw": 3.978
         },
         "Jun25": {
           "clasificacion": "A",
@@ -596,7 +631,8 @@
           "energia_cobrada": 0.87,
           "pct_servicio": 94.83,
           "pct_sin_servicio": 5.17,
-          "interrupcion_programada": 12.0
+          "interrupcion_programada": 12.0,
+          "demanda_mw": 3.639
         }
       },
       "score_pv": 53.9
@@ -662,7 +698,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 97.98,
           "pct_sin_servicio": 2.02,
-          "interrupcion_programada": 7.0
+          "interrupcion_programada": 7.0,
+          "demanda_mw": null
         },
         "Abr26": {
           "clasificacion": "B",
@@ -674,7 +711,8 @@
           "energia_cobrada": 1.82,
           "pct_servicio": 97.98,
           "pct_sin_servicio": 2.02,
-          "interrupcion_programada": 7.0
+          "interrupcion_programada": 7.0,
+          "demanda_mw": 2.806
         },
         "Mar26": {
           "clasificacion": "B",
@@ -686,7 +724,8 @@
           "energia_cobrada": 1.79,
           "pct_servicio": 99.07,
           "pct_sin_servicio": 0.93,
-          "interrupcion_programada": 7.0
+          "interrupcion_programada": 7.0,
+          "demanda_mw": 2.688
         },
         "Feb26": {
           "clasificacion": "B",
@@ -698,7 +737,8 @@
           "energia_cobrada": 1.52,
           "pct_servicio": 98.0,
           "pct_sin_servicio": 2.0,
-          "interrupcion_programada": 3.0
+          "interrupcion_programada": 3.0,
+          "demanda_mw": 2.664
         },
         "Ene26": {
           "clasificacion": "B",
@@ -710,7 +750,8 @@
           "energia_cobrada": 1.81,
           "pct_servicio": 97.92,
           "pct_sin_servicio": 2.08,
-          "interrupcion_programada": 7.0
+          "interrupcion_programada": 7.0,
+          "demanda_mw": 2.634
         },
         "Dic25": {
           "clasificacion": "B",
@@ -722,7 +763,8 @@
           "energia_cobrada": 1.85,
           "pct_servicio": 99.29,
           "pct_sin_servicio": 0.71,
-          "interrupcion_programada": 7.0
+          "interrupcion_programada": 7.0,
+          "demanda_mw": 2.849
         },
         "Nov25": {
           "clasificacion": "B",
@@ -734,7 +776,8 @@
           "energia_cobrada": 1.92,
           "pct_servicio": 97.85,
           "pct_sin_servicio": 2.15,
-          "interrupcion_programada": 6.0
+          "interrupcion_programada": 6.0,
+          "demanda_mw": 2.958
         },
         "Oct25": {
           "clasificacion": "B",
@@ -746,7 +789,8 @@
           "energia_cobrada": 2.25,
           "pct_servicio": 97.55,
           "pct_sin_servicio": 2.45,
-          "interrupcion_programada": 9.0
+          "interrupcion_programada": 9.0,
+          "demanda_mw": 3.105
         },
         "Sep25": {
           "clasificacion": "B",
@@ -758,7 +802,8 @@
           "energia_cobrada": 2.23,
           "pct_servicio": 98.67,
           "pct_sin_servicio": 1.33,
-          "interrupcion_programada": 9.0
+          "interrupcion_programada": 9.0,
+          "demanda_mw": 3.486
         },
         "Ago25": {
           "clasificacion": "B",
@@ -770,7 +815,8 @@
           "energia_cobrada": 1.94,
           "pct_servicio": 98.46,
           "pct_sin_servicio": 1.54,
-          "interrupcion_programada": 3.0
+          "interrupcion_programada": 3.0,
+          "demanda_mw": 3.629
         },
         "Jul25": {
           "clasificacion": "B",
@@ -782,7 +828,8 @@
           "energia_cobrada": 1.92,
           "pct_servicio": 98.72,
           "pct_sin_servicio": 1.28,
-          "interrupcion_programada": 9.0
+          "interrupcion_programada": 9.0,
+          "demanda_mw": 3.468
         },
         "Jun25": {
           "clasificacion": "A",
@@ -794,7 +841,8 @@
           "energia_cobrada": 1.86,
           "pct_servicio": 99.09,
           "pct_sin_servicio": 0.91,
-          "interrupcion_programada": 4.0
+          "interrupcion_programada": 4.0,
+          "demanda_mw": 3.25
         }
       },
       "score_pv": 44.5
@@ -844,7 +892,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 100.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 3.0
+          "interrupcion_programada": 3.0,
+          "demanda_mw": null
         },
         "Nov23": {
           "clasificacion": "A",
@@ -856,7 +905,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 99.79,
           "pct_sin_servicio": 0.21,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         },
         "Oct23": {
           "clasificacion": "A",
@@ -868,7 +918,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 99.27,
           "pct_sin_servicio": 0.73,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         },
         "Sep23": {
           "clasificacion": "A",
@@ -880,7 +931,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 99.86,
           "pct_sin_servicio": 0.14,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         },
         "Ago23": {
           "clasificacion": "A",
@@ -892,7 +944,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 99.68,
           "pct_sin_servicio": 0.32,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         },
         "Jul23": {
           "clasificacion": "A",
@@ -904,7 +957,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 100.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         },
         "Jun23": {
           "clasificacion": "A",
@@ -916,7 +970,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 99.9,
           "pct_sin_servicio": 0.1,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         },
         "May23": {
           "clasificacion": "A",
@@ -928,7 +983,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 99.62,
           "pct_sin_servicio": 0.38,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         },
         "Abr23": {
           "clasificacion": "A",
@@ -940,7 +996,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 99.93,
           "pct_sin_servicio": 0.07,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         },
         "Mar23": {
           "clasificacion": "A",
@@ -952,7 +1009,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 99.71,
           "pct_sin_servicio": 0.29,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         }
       },
       "score_pv": 17.6
@@ -1007,7 +1065,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 98.91,
           "pct_sin_servicio": 1.09,
-          "interrupcion_programada": 10.0
+          "interrupcion_programada": 10.0,
+          "demanda_mw": null
         },
         "Abr26": {
           "clasificacion": "B",
@@ -1019,7 +1078,8 @@
           "energia_cobrada": 0.28,
           "pct_servicio": 98.91,
           "pct_sin_servicio": 1.09,
-          "interrupcion_programada": 10.0
+          "interrupcion_programada": 10.0,
+          "demanda_mw": 0.778
         },
         "Mar26": {
           "clasificacion": "B",
@@ -1031,7 +1091,8 @@
           "energia_cobrada": 0.32,
           "pct_servicio": 100.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 12.0
+          "interrupcion_programada": 12.0,
+          "demanda_mw": 0.739
         },
         "Feb26": {
           "clasificacion": "B",
@@ -1043,7 +1104,8 @@
           "energia_cobrada": 0.28,
           "pct_servicio": 99.59,
           "pct_sin_servicio": 0.41,
-          "interrupcion_programada": 12.0
+          "interrupcion_programada": 12.0,
+          "demanda_mw": 0.744
         },
         "Ene26": {
           "clasificacion": "B",
@@ -1055,7 +1117,8 @@
           "energia_cobrada": 0.31,
           "pct_servicio": 99.55,
           "pct_sin_servicio": 0.45,
-          "interrupcion_programada": 12.0
+          "interrupcion_programada": 12.0,
+          "demanda_mw": 0.726
         },
         "Dic25": {
           "clasificacion": "B",
@@ -1067,7 +1130,8 @@
           "energia_cobrada": 0.36,
           "pct_servicio": 99.49,
           "pct_sin_servicio": 0.51,
-          "interrupcion_programada": 8.0
+          "interrupcion_programada": 8.0,
+          "demanda_mw": 0.793
         },
         "Nov25": {
           "clasificacion": "B",
@@ -1079,7 +1143,8 @@
           "energia_cobrada": 0.34,
           "pct_servicio": 100.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 10.0
+          "interrupcion_programada": 10.0,
+          "demanda_mw": 0.833
         },
         "Oct25": {
           "clasificacion": "B",
@@ -1091,7 +1156,8 @@
           "energia_cobrada": 0.39,
           "pct_servicio": 98.3,
           "pct_sin_servicio": 1.7,
-          "interrupcion_programada": 12.0
+          "interrupcion_programada": 12.0,
+          "demanda_mw": 0.86
         },
         "Sep25": {
           "clasificacion": "B",
@@ -1103,7 +1169,8 @@
           "energia_cobrada": 0.39,
           "pct_servicio": 98.39,
           "pct_sin_servicio": 1.61,
-          "interrupcion_programada": 8.0
+          "interrupcion_programada": 8.0,
+          "demanda_mw": 0.972
         },
         "Ago25": {
           "clasificacion": "B",
@@ -1115,7 +1182,8 @@
           "energia_cobrada": 0.35,
           "pct_servicio": 99.12,
           "pct_sin_servicio": 0.88,
-          "interrupcion_programada": 4.0
+          "interrupcion_programada": 4.0,
+          "demanda_mw": 1.008
         },
         "Jul25": {
           "clasificacion": "B",
@@ -1127,7 +1195,8 @@
           "energia_cobrada": 0.38,
           "pct_servicio": 98.6,
           "pct_sin_servicio": 1.4,
-          "interrupcion_programada": 10.0
+          "interrupcion_programada": 10.0,
+          "demanda_mw": 0.968
         },
         "Jun25": {
           "clasificacion": "A",
@@ -1139,7 +1208,8 @@
           "energia_cobrada": 0.35,
           "pct_servicio": 100.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 12.0
+          "interrupcion_programada": 12.0,
+          "demanda_mw": 0.903
         }
       },
       "score_pv": 30.2
@@ -1199,7 +1269,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 99.61,
           "pct_sin_servicio": 0.39,
-          "interrupcion_programada": 6.0
+          "interrupcion_programada": 6.0,
+          "demanda_mw": null
         },
         "Abr26": {
           "clasificacion": "C",
@@ -1211,7 +1282,8 @@
           "energia_cobrada": 1.25,
           "pct_servicio": 99.61,
           "pct_sin_servicio": 0.39,
-          "interrupcion_programada": 6.0
+          "interrupcion_programada": 6.0,
+          "demanda_mw": 2.75
         },
         "Mar26": {
           "clasificacion": "C",
@@ -1223,7 +1295,8 @@
           "energia_cobrada": 1.41,
           "pct_servicio": 97.97,
           "pct_sin_servicio": 2.03,
-          "interrupcion_programada": 6.0
+          "interrupcion_programada": 6.0,
+          "demanda_mw": 2.554
         },
         "Feb26": {
           "clasificacion": "C",
@@ -1235,7 +1308,8 @@
           "energia_cobrada": 1.25,
           "pct_servicio": 97.95,
           "pct_sin_servicio": 2.05,
-          "interrupcion_programada": 7.0
+          "interrupcion_programada": 7.0,
+          "demanda_mw": 2.589
         },
         "Ene26": {
           "clasificacion": "C",
@@ -1247,7 +1321,8 @@
           "energia_cobrada": 1.38,
           "pct_servicio": 98.32,
           "pct_sin_servicio": 1.68,
-          "interrupcion_programada": 7.0
+          "interrupcion_programada": 7.0,
+          "demanda_mw": 2.836
         },
         "Dic25": {
           "clasificacion": "C",
@@ -1259,7 +1334,8 @@
           "energia_cobrada": 1.38,
           "pct_servicio": 97.97,
           "pct_sin_servicio": 2.03,
-          "interrupcion_programada": 10.0
+          "interrupcion_programada": 10.0,
+          "demanda_mw": 2.836
         },
         "Nov25": {
           "clasificacion": "C",
@@ -1271,7 +1347,8 @@
           "energia_cobrada": 1.41,
           "pct_servicio": 97.63,
           "pct_sin_servicio": 2.37,
-          "interrupcion_programada": 9.0
+          "interrupcion_programada": 9.0,
+          "demanda_mw": 2.986
         },
         "Oct25": {
           "clasificacion": "C",
@@ -1283,7 +1360,8 @@
           "energia_cobrada": 1.6,
           "pct_servicio": 96.85,
           "pct_sin_servicio": 3.15,
-          "interrupcion_programada": 12.0
+          "interrupcion_programada": 12.0,
+          "demanda_mw": 3.132
         },
         "Sep25": {
           "clasificacion": "C",
@@ -1295,7 +1373,8 @@
           "energia_cobrada": 1.52,
           "pct_servicio": 97.13,
           "pct_sin_servicio": 2.87,
-          "interrupcion_programada": 12.0
+          "interrupcion_programada": 12.0,
+          "demanda_mw": 3.736
         },
         "Ago25": {
           "clasificacion": "C",
@@ -1307,7 +1386,8 @@
           "energia_cobrada": 1.42,
           "pct_servicio": 97.47,
           "pct_sin_servicio": 2.53,
-          "interrupcion_programada": 6.0
+          "interrupcion_programada": 6.0,
+          "demanda_mw": 4.005
         },
         "Jul25": {
           "clasificacion": "C",
@@ -1319,7 +1399,8 @@
           "energia_cobrada": 1.43,
           "pct_servicio": 98.65,
           "pct_sin_servicio": 1.35,
-          "interrupcion_programada": 9.0
+          "interrupcion_programada": 9.0,
+          "demanda_mw": 3.616
         },
         "Jun25": {
           "clasificacion": "A",
@@ -1331,7 +1412,8 @@
           "energia_cobrada": 1.31,
           "pct_servicio": 97.1,
           "pct_sin_servicio": 2.9,
-          "interrupcion_programada": 17.0
+          "interrupcion_programada": 17.0,
+          "demanda_mw": 3.167
         }
       },
       "score_pv": 45.4
@@ -1386,7 +1468,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 97.86,
           "pct_sin_servicio": 2.14,
-          "interrupcion_programada": 11.0
+          "interrupcion_programada": 11.0,
+          "demanda_mw": null
         },
         "Abr26": {
           "clasificacion": "C",
@@ -1398,7 +1481,8 @@
           "energia_cobrada": 0.22,
           "pct_servicio": 97.86,
           "pct_sin_servicio": 2.14,
-          "interrupcion_programada": 11.0
+          "interrupcion_programada": 11.0,
+          "demanda_mw": 0.806
         },
         "Mar26": {
           "clasificacion": "C",
@@ -1410,7 +1494,8 @@
           "energia_cobrada": 0.23,
           "pct_servicio": 98.34,
           "pct_sin_servicio": 1.66,
-          "interrupcion_programada": 12.0
+          "interrupcion_programada": 12.0,
+          "demanda_mw": 0.753
         },
         "Feb26": {
           "clasificacion": "C",
@@ -1422,7 +1507,8 @@
           "energia_cobrada": 0.22,
           "pct_servicio": 97.64,
           "pct_sin_servicio": 2.36,
-          "interrupcion_programada": 10.0
+          "interrupcion_programada": 10.0,
+          "demanda_mw": 0.759
         },
         "Ene26": {
           "clasificacion": "C",
@@ -1434,7 +1520,8 @@
           "energia_cobrada": 0.23,
           "pct_servicio": 97.24,
           "pct_sin_servicio": 2.76,
-          "interrupcion_programada": 10.0
+          "interrupcion_programada": 10.0,
+          "demanda_mw": 0.551
         },
         "Dic25": {
           "clasificacion": "C",
@@ -1446,7 +1533,8 @@
           "energia_cobrada": 0.28,
           "pct_servicio": 98.45,
           "pct_sin_servicio": 1.55,
-          "interrupcion_programada": 6.0
+          "interrupcion_programada": 6.0,
+          "demanda_mw": 0.793
         },
         "Nov25": {
           "clasificacion": "C",
@@ -1458,7 +1546,8 @@
           "energia_cobrada": 0.26,
           "pct_servicio": 98.99,
           "pct_sin_servicio": 1.01,
-          "interrupcion_programada": 6.0
+          "interrupcion_programada": 6.0,
+          "demanda_mw": 0.847
         },
         "Oct25": {
           "clasificacion": "C",
@@ -1470,7 +1559,8 @@
           "energia_cobrada": 0.27,
           "pct_servicio": 98.02,
           "pct_sin_servicio": 1.98,
-          "interrupcion_programada": 10.0
+          "interrupcion_programada": 10.0,
+          "demanda_mw": 0.887
         },
         "Sep25": {
           "clasificacion": "C",
@@ -1482,7 +1572,8 @@
           "energia_cobrada": 0.28,
           "pct_servicio": 98.58,
           "pct_sin_servicio": 1.42,
-          "interrupcion_programada": 6.0
+          "interrupcion_programada": 6.0,
+          "demanda_mw": 0.764
         },
         "Ago25": {
           "clasificacion": "C",
@@ -1494,7 +1585,8 @@
           "energia_cobrada": 0.27,
           "pct_servicio": 98.19,
           "pct_sin_servicio": 1.81,
-          "interrupcion_programada": 4.0
+          "interrupcion_programada": 4.0,
+          "demanda_mw": 0.82
         },
         "Jul25": {
           "clasificacion": "C",
@@ -1506,7 +1598,8 @@
           "energia_cobrada": 0.25,
           "pct_servicio": 97.94,
           "pct_sin_servicio": 2.06,
-          "interrupcion_programada": 8.0
+          "interrupcion_programada": 8.0,
+          "demanda_mw": 0.887
         },
         "Jun25": {
           "clasificacion": "A",
@@ -1518,7 +1611,8 @@
           "energia_cobrada": 0.25,
           "pct_servicio": 98.19,
           "pct_sin_servicio": 1.81,
-          "interrupcion_programada": 10.0
+          "interrupcion_programada": 10.0,
+          "demanda_mw": 0.861
         }
       },
       "score_pv": 32.1
@@ -1565,7 +1659,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 98.04,
           "pct_sin_servicio": 1.96,
-          "interrupcion_programada": 3.0
+          "interrupcion_programada": 3.0,
+          "demanda_mw": null
         },
         "Jun24": {
           "clasificacion": "A",
@@ -1577,7 +1672,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 99.25,
           "pct_sin_servicio": 0.75,
-          "interrupcion_programada": 6.0
+          "interrupcion_programada": 6.0,
+          "demanda_mw": null
         },
         "May24": {
           "clasificacion": "A",
@@ -1589,7 +1685,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 98.08,
           "pct_sin_servicio": 1.92,
-          "interrupcion_programada": 6.0
+          "interrupcion_programada": 6.0,
+          "demanda_mw": null
         },
         "Abr24": {
           "clasificacion": "A",
@@ -1601,7 +1698,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 98.3,
           "pct_sin_servicio": 1.7,
-          "interrupcion_programada": 6.0
+          "interrupcion_programada": 6.0,
+          "demanda_mw": null
         },
         "Mar24": {
           "clasificacion": "A",
@@ -1613,7 +1711,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 99.11,
           "pct_sin_servicio": 0.89,
-          "interrupcion_programada": 3.0
+          "interrupcion_programada": 3.0,
+          "demanda_mw": null
         },
         "Feb24": {
           "clasificacion": "A",
@@ -1625,7 +1724,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 99.66,
           "pct_sin_servicio": 0.34,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         }
       },
       "score_pv": 18.0
@@ -1674,7 +1774,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 100.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         },
         "Jul22": {
           "clasificacion": "A",
@@ -1686,7 +1787,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 100.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         },
         "Jun22": {
           "clasificacion": "A",
@@ -1698,7 +1800,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 100.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 14.0
+          "interrupcion_programada": 14.0,
+          "demanda_mw": null
         },
         "May22": {
           "clasificacion": "A",
@@ -1710,7 +1813,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 92.53,
           "pct_sin_servicio": 7.47,
-          "interrupcion_programada": 58.0
+          "interrupcion_programada": 58.0,
+          "demanda_mw": null
         },
         "Abr22": {
           "clasificacion": "A",
@@ -1722,7 +1826,8 @@
           "energia_cobrada": 0.42,
           "pct_servicio": 95.38,
           "pct_sin_servicio": 4.62,
-          "interrupcion_programada": 49.0
+          "interrupcion_programada": 49.0,
+          "demanda_mw": 0.25
         },
         "Mar22": {
           "clasificacion": "A",
@@ -1734,7 +1839,8 @@
           "energia_cobrada": 0.57,
           "pct_servicio": 92.51,
           "pct_sin_servicio": 7.49,
-          "interrupcion_programada": 49.0
+          "interrupcion_programada": 49.0,
+          "demanda_mw": 0.605
         },
         "Feb22": {
           "clasificacion": "A",
@@ -1746,7 +1852,8 @@
           "energia_cobrada": 0.62,
           "pct_servicio": 99.59,
           "pct_sin_servicio": 0.41,
-          "interrupcion_programada": 1.0
+          "interrupcion_programada": 1.0,
+          "demanda_mw": 1.071
         },
         "Ene22": {
           "clasificacion": "A",
@@ -1758,7 +1865,8 @@
           "energia_cobrada": 0.66,
           "pct_servicio": 97.66,
           "pct_sin_servicio": 2.34,
-          "interrupcion_programada": 35.0
+          "interrupcion_programada": 35.0,
+          "demanda_mw": 1.25
         },
         "Dic21": {
           "clasificacion": "A",
@@ -1770,7 +1878,8 @@
           "energia_cobrada": 0.89,
           "pct_servicio": 95.49,
           "pct_sin_servicio": 4.51,
-          "interrupcion_programada": 25.0
+          "interrupcion_programada": 25.0,
+          "demanda_mw": 1.169
         },
         "Nov21": {
           "clasificacion": "A",
@@ -1782,7 +1891,8 @@
           "energia_cobrada": 0.77,
           "pct_servicio": 95.75,
           "pct_sin_servicio": 4.25,
-          "interrupcion_programada": 18.0
+          "interrupcion_programada": 18.0,
+          "demanda_mw": 1.542
         },
         "Oct21": {
           "clasificacion": "A",
@@ -1794,7 +1904,8 @@
           "energia_cobrada": 1.26,
           "pct_servicio": 96.96,
           "pct_sin_servicio": 3.04,
-          "interrupcion_programada": 19.0
+          "interrupcion_programada": 19.0,
+          "demanda_mw": 2.312
         },
         "Sep21": {
           "clasificacion": "A",
@@ -1806,7 +1917,8 @@
           "energia_cobrada": 1.31,
           "pct_servicio": 94.94,
           "pct_sin_servicio": 5.06,
-          "interrupcion_programada": 36.0
+          "interrupcion_programada": 36.0,
+          "demanda_mw": 2.319
         }
       },
       "score_pv": null
@@ -1859,7 +1971,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 100.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         },
         "Jun22": {
           "clasificacion": "D",
@@ -1871,7 +1984,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 100.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         },
         "May22": {
           "clasificacion": "D",
@@ -1883,7 +1997,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 100.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         },
         "Abr22": {
           "clasificacion": "D",
@@ -1895,7 +2010,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 100.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         },
         "Mar22": {
           "clasificacion": "D",
@@ -1907,7 +2023,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 100.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         },
         "Feb22": {
           "clasificacion": "D",
@@ -1919,7 +2036,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 100.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         },
         "Ene22": {
           "clasificacion": "D",
@@ -1931,7 +2049,8 @@
           "energia_cobrada": 0.05,
           "pct_servicio": 100.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": 0.121
         },
         "Dic21": {
           "clasificacion": "D",
@@ -1943,7 +2062,8 @@
           "energia_cobrada": 0.05,
           "pct_servicio": 100.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": 0.134
         },
         "Nov21": {
           "clasificacion": "D",
@@ -1955,7 +2075,8 @@
           "energia_cobrada": 0.05,
           "pct_servicio": 99.91,
           "pct_sin_servicio": 0.09,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": 0.181
         },
         "Oct21": {
           "clasificacion": "D",
@@ -1967,7 +2088,8 @@
           "energia_cobrada": 0.06,
           "pct_servicio": 100.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": 0.161
         },
         "Sep21": {
           "clasificacion": "D",
@@ -1979,7 +2101,8 @@
           "energia_cobrada": 0.05,
           "pct_servicio": 99.98,
           "pct_sin_servicio": 0.02,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": 0.167
         },
         "Ago21": {
           "clasificacion": "D",
@@ -1991,7 +2114,8 @@
           "energia_cobrada": 0.05,
           "pct_servicio": 99.78,
           "pct_sin_servicio": 0.22,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": 0.148
         }
       },
       "score_pv": 24.3
@@ -2044,7 +2168,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 100.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         },
         "Jun22": {
           "clasificacion": "D",
@@ -2056,7 +2181,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 100.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         },
         "May22": {
           "clasificacion": "D",
@@ -2068,7 +2194,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 100.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         },
         "Abr22": {
           "clasificacion": "D",
@@ -2080,7 +2207,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 100.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": 0.167
         },
         "Mar22": {
           "clasificacion": "D",
@@ -2092,7 +2220,8 @@
           "energia_cobrada": 0.02,
           "pct_servicio": 100.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": 0.188
         },
         "Feb22": {
           "clasificacion": "D",
@@ -2104,7 +2233,8 @@
           "energia_cobrada": 0.02,
           "pct_servicio": 99.65,
           "pct_sin_servicio": 0.35,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": 0.074
         },
         "Ene22": {
           "clasificacion": "D",
@@ -2116,7 +2246,8 @@
           "energia_cobrada": 0.02,
           "pct_servicio": 99.94,
           "pct_sin_servicio": 0.06,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": 0.094
         },
         "Dic21": {
           "clasificacion": "D",
@@ -2128,7 +2259,8 @@
           "energia_cobrada": 0.02,
           "pct_servicio": 99.66,
           "pct_sin_servicio": 0.34,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": 0.296
         },
         "Nov21": {
           "clasificacion": "D",
@@ -2140,7 +2272,8 @@
           "energia_cobrada": 0.03,
           "pct_servicio": 98.06,
           "pct_sin_servicio": 1.94,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": 0.319
         },
         "Oct21": {
           "clasificacion": "D",
@@ -2152,7 +2285,8 @@
           "energia_cobrada": 0.02,
           "pct_servicio": 99.73,
           "pct_sin_servicio": 0.27,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": 0.081
         },
         "Sep21": {
           "clasificacion": "D",
@@ -2164,7 +2298,8 @@
           "energia_cobrada": 0.02,
           "pct_servicio": 99.55,
           "pct_sin_servicio": 0.45,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": 0.333
         },
         "Ago21": {
           "clasificacion": "D",
@@ -2176,7 +2311,8 @@
           "energia_cobrada": 0.02,
           "pct_servicio": 99.02,
           "pct_sin_servicio": 0.98,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": 0.282
         }
       },
       "score_pv": 31.2
@@ -2233,7 +2369,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 0.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         },
         "Dic22": {
           "clasificacion": "A",
@@ -2245,7 +2382,8 @@
           "energia_cobrada": 0.05,
           "pct_servicio": 0.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         },
         "Oct22": {
           "clasificacion": "A",
@@ -2257,7 +2395,8 @@
           "energia_cobrada": 0.09,
           "pct_servicio": 0.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": 0.161
         },
         "Sep22": {
           "clasificacion": "A",
@@ -2269,7 +2408,8 @@
           "energia_cobrada": 0.29,
           "pct_servicio": 95.95,
           "pct_sin_servicio": 4.05,
-          "interrupcion_programada": 29.0
+          "interrupcion_programada": 29.0,
+          "demanda_mw": 0.889
         },
         "Ago22": {
           "clasificacion": "A",
@@ -2281,7 +2421,8 @@
           "energia_cobrada": 0.33,
           "pct_servicio": 93.54,
           "pct_sin_servicio": 6.46,
-          "interrupcion_programada": 35.0
+          "interrupcion_programada": 35.0,
+          "demanda_mw": 1.304
         },
         "Jul22": {
           "clasificacion": "A",
@@ -2293,7 +2434,8 @@
           "energia_cobrada": 0.51,
           "pct_servicio": 92.85,
           "pct_sin_servicio": 7.15,
-          "interrupcion_programada": 28.0
+          "interrupcion_programada": 28.0,
+          "demanda_mw": 1.452
         },
         "Jun22": {
           "clasificacion": "A",
@@ -2305,7 +2447,8 @@
           "energia_cobrada": 0.5,
           "pct_servicio": 97.71,
           "pct_sin_servicio": 2.29,
-          "interrupcion_programada": 21.0
+          "interrupcion_programada": 21.0,
+          "demanda_mw": 1.972
         },
         "May22": {
           "clasificacion": "A",
@@ -2317,7 +2460,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 93.69,
           "pct_sin_servicio": 6.31,
-          "interrupcion_programada": 41.0
+          "interrupcion_programada": 41.0,
+          "demanda_mw": null
         },
         "Abr22": {
           "clasificacion": "A",
@@ -2329,7 +2473,8 @@
           "energia_cobrada": 0.69,
           "pct_servicio": 96.15,
           "pct_sin_servicio": 3.85,
-          "interrupcion_programada": 35.0
+          "interrupcion_programada": 35.0,
+          "demanda_mw": 2.083
         },
         "Mar22": {
           "clasificacion": "A",
@@ -2341,7 +2486,8 @@
           "energia_cobrada": 0.79,
           "pct_servicio": 92.37,
           "pct_sin_servicio": 7.63,
-          "interrupcion_programada": 36.0
+          "interrupcion_programada": 36.0,
+          "demanda_mw": 2.137
         },
         "Feb22": {
           "clasificacion": "A",
@@ -2353,7 +2499,8 @@
           "energia_cobrada": 0.76,
           "pct_servicio": 94.37,
           "pct_sin_servicio": 5.63,
-          "interrupcion_programada": 36.0
+          "interrupcion_programada": 36.0,
+          "demanda_mw": 1.771
         },
         "Ene22": {
           "clasificacion": "A",
@@ -2365,7 +2512,8 @@
           "energia_cobrada": 1.0,
           "pct_servicio": 96.12,
           "pct_sin_servicio": 3.88,
-          "interrupcion_programada": 21.0
+          "interrupcion_programada": 21.0,
+          "demanda_mw": 2.137
         }
       },
       "score_pv": 43.1
@@ -2417,7 +2565,8 @@
           "energia_cobrada": 0.05,
           "pct_servicio": 100.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": 0.202
         },
         "Jun22": {
           "clasificacion": "C",
@@ -2429,7 +2578,8 @@
           "energia_cobrada": 0.14,
           "pct_servicio": 100.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": 0.083
         },
         "May22": {
           "clasificacion": "C",
@@ -2441,7 +2591,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 97.49,
           "pct_sin_servicio": 2.51,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         },
         "Abr22": {
           "clasificacion": "C",
@@ -2453,7 +2604,8 @@
           "energia_cobrada": 0.14,
           "pct_servicio": 90.03,
           "pct_sin_servicio": 9.97,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": 0.306
         },
         "Mar22": {
           "clasificacion": "C",
@@ -2465,7 +2617,8 @@
           "energia_cobrada": 0.14,
           "pct_servicio": 88.34,
           "pct_sin_servicio": 11.66,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": 0.296
         },
         "Feb22": {
           "clasificacion": "C",
@@ -2477,7 +2630,8 @@
           "energia_cobrada": 0.15,
           "pct_servicio": 92.52,
           "pct_sin_servicio": 7.48,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": 0.298
         },
         "Ene22": {
           "clasificacion": "C",
@@ -2489,7 +2643,8 @@
           "energia_cobrada": 0.14,
           "pct_servicio": 92.32,
           "pct_sin_servicio": 7.68,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": 0.309
         },
         "Dic21": {
           "clasificacion": "C",
@@ -2501,7 +2656,8 @@
           "energia_cobrada": 0.14,
           "pct_servicio": 90.66,
           "pct_sin_servicio": 9.34,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": 0.323
         },
         "Nov21": {
           "clasificacion": "C",
@@ -2513,7 +2669,8 @@
           "energia_cobrada": 0.16,
           "pct_servicio": 91.98,
           "pct_sin_servicio": 8.02,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": 0.333
         },
         "Oct21": {
           "clasificacion": "C",
@@ -2525,7 +2682,8 @@
           "energia_cobrada": 0.16,
           "pct_servicio": 92.24,
           "pct_sin_servicio": 7.76,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": 0.349
         },
         "Sep21": {
           "clasificacion": "C",
@@ -2537,7 +2695,8 @@
           "energia_cobrada": 0.15,
           "pct_servicio": 90.44,
           "pct_sin_servicio": 9.56,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": 0.375
         },
         "Ago21": {
           "clasificacion": "C",
@@ -2549,7 +2708,8 @@
           "energia_cobrada": 0.14,
           "pct_servicio": 90.62,
           "pct_sin_servicio": 9.38,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": 0.417
         }
       },
       "score_pv": 28.4
@@ -2600,7 +2760,8 @@
           "energia_cobrada": 0.1,
           "pct_servicio": 99.82,
           "pct_sin_servicio": 0.18,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": 0.655
         },
         "Ene22": {
           "clasificacion": "D",
@@ -2612,7 +2773,8 @@
           "energia_cobrada": 0.11,
           "pct_servicio": 99.77,
           "pct_sin_servicio": 0.23,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": 0.685
         },
         "Dic21": {
           "clasificacion": "D",
@@ -2624,7 +2786,8 @@
           "energia_cobrada": 0.11,
           "pct_servicio": 99.47,
           "pct_sin_servicio": 0.53,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": 0.712
         },
         "Nov21": {
           "clasificacion": "D",
@@ -2636,7 +2799,8 @@
           "energia_cobrada": 0.13,
           "pct_servicio": 99.54,
           "pct_sin_servicio": 0.46,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": 0.75
         },
         "Oct21": {
           "clasificacion": "D",
@@ -2648,7 +2812,8 @@
           "energia_cobrada": 0.1,
           "pct_servicio": 98.49,
           "pct_sin_servicio": 1.51,
-          "interrupcion_programada": 7.0
+          "interrupcion_programada": 7.0,
+          "demanda_mw": 0.726
         },
         "Sep21": {
           "clasificacion": "D",
@@ -2660,7 +2825,8 @@
           "energia_cobrada": 0.12,
           "pct_servicio": 98.4,
           "pct_sin_servicio": 1.6,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": 0.764
         },
         "Ago21": {
           "clasificacion": "D",
@@ -2672,7 +2838,8 @@
           "energia_cobrada": 0.11,
           "pct_servicio": 99.2,
           "pct_sin_servicio": 0.8,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": 0.739
         },
         "Jul21": {
           "clasificacion": "D",
@@ -2684,7 +2851,8 @@
           "energia_cobrada": 0.11,
           "pct_servicio": 99.13,
           "pct_sin_servicio": 0.87,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": 0.726
         },
         "Jun21": {
           "clasificacion": "D",
@@ -2696,7 +2864,8 @@
           "energia_cobrada": 0.11,
           "pct_servicio": 97.42,
           "pct_sin_servicio": 2.58,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": 0.458
         },
         "May21": {
           "clasificacion": "D",
@@ -2708,7 +2877,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 99.33,
           "pct_sin_servicio": 0.67,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         },
         "Abr21": {
           "clasificacion": "D",
@@ -2720,7 +2890,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 99.47,
           "pct_sin_servicio": 0.53,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         },
         "Mar21": {
           "clasificacion": "D",
@@ -2732,7 +2903,8 @@
           "energia_cobrada": 0.1,
           "pct_servicio": 99.72,
           "pct_sin_servicio": 0.28,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": 0.645
         }
       },
       "score_pv": 32.4
@@ -2784,7 +2956,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 100.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         },
         "Mar18": {
           "clasificacion": "A",
@@ -2796,7 +2969,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 100.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         },
         "Feb18": {
           "clasificacion": "A",
@@ -2808,7 +2982,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 100.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         },
         "Ene18": {
           "clasificacion": "A",
@@ -2820,7 +2995,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 100.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         },
         "Dic17": {
           "clasificacion": "A",
@@ -2832,7 +3008,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 100.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         },
         "Nov17": {
           "clasificacion": "A",
@@ -2844,7 +3021,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 100.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         },
         "Oct17": {
           "clasificacion": "A",
@@ -2856,7 +3034,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 100.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         },
         "Sep17": {
           "clasificacion": "A",
@@ -2868,7 +3047,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 100.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         },
         "Ago17": {
           "clasificacion": "A",
@@ -2880,7 +3060,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 99.63,
           "pct_sin_servicio": 0.37,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         },
         "Jul17": {
           "clasificacion": "A",
@@ -2892,7 +3073,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 100.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         },
         "Jun17": {
           "clasificacion": "A",
@@ -2904,7 +3086,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 99.5,
           "pct_sin_servicio": 0.5,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         },
         "May17": {
           "clasificacion": "A",
@@ -2916,7 +3099,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 100.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         }
       },
       "score_pv": 17.6
@@ -2975,7 +3159,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 97.79,
           "pct_sin_servicio": 2.21,
-          "interrupcion_programada": 11.0
+          "interrupcion_programada": 11.0,
+          "demanda_mw": null
         },
         "Abr26": {
           "clasificacion": "C",
@@ -2987,7 +3172,8 @@
           "energia_cobrada": 1.2,
           "pct_servicio": 97.79,
           "pct_sin_servicio": 2.21,
-          "interrupcion_programada": 11.0
+          "interrupcion_programada": 11.0,
+          "demanda_mw": 2.722
         },
         "Mar26": {
           "clasificacion": "C",
@@ -2999,7 +3185,8 @@
           "energia_cobrada": 1.4,
           "pct_servicio": 99.87,
           "pct_sin_servicio": 0.13,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": 2.554
         },
         "Feb26": {
           "clasificacion": "C",
@@ -3011,7 +3198,8 @@
           "energia_cobrada": 1.13,
           "pct_servicio": 98.71,
           "pct_sin_servicio": 1.29,
-          "interrupcion_programada": 3.0
+          "interrupcion_programada": 3.0,
+          "demanda_mw": 2.56
         },
         "Ene26": {
           "clasificacion": "C",
@@ -3023,7 +3211,8 @@
           "energia_cobrada": 1.38,
           "pct_servicio": 98.9,
           "pct_sin_servicio": 1.1,
-          "interrupcion_programada": 4.0
+          "interrupcion_programada": 4.0,
+          "demanda_mw": 2.675
         },
         "Dic25": {
           "clasificacion": "C",
@@ -3035,7 +3224,8 @@
           "energia_cobrada": 1.51,
           "pct_servicio": 99.83,
           "pct_sin_servicio": 0.17,
-          "interrupcion_programada": 3.0
+          "interrupcion_programada": 3.0,
+          "demanda_mw": 2.849
         },
         "Nov25": {
           "clasificacion": "C",
@@ -3047,7 +3237,8 @@
           "energia_cobrada": 1.29,
           "pct_servicio": 99.13,
           "pct_sin_servicio": 0.87,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": 2.958
         },
         "Oct25": {
           "clasificacion": "C",
@@ -3059,7 +3250,8 @@
           "energia_cobrada": 1.53,
           "pct_servicio": 97.39,
           "pct_sin_servicio": 2.61,
-          "interrupcion_programada": 12.0
+          "interrupcion_programada": 12.0,
+          "demanda_mw": 2.957
         },
         "Sep25": {
           "clasificacion": "C",
@@ -3071,7 +3263,8 @@
           "energia_cobrada": 1.47,
           "pct_servicio": 98.34,
           "pct_sin_servicio": 1.66,
-          "interrupcion_programada": 3.0
+          "interrupcion_programada": 3.0,
+          "demanda_mw": 3.278
         },
         "Ago25": {
           "clasificacion": "C",
@@ -3083,7 +3276,8 @@
           "energia_cobrada": 1.37,
           "pct_servicio": 98.76,
           "pct_sin_servicio": 1.24,
-          "interrupcion_programada": 4.0
+          "interrupcion_programada": 4.0,
+          "demanda_mw": 3.387
         },
         "Jul25": {
           "clasificacion": "C",
@@ -3095,7 +3289,8 @@
           "energia_cobrada": 1.48,
           "pct_servicio": 99.06,
           "pct_sin_servicio": 0.94,
-          "interrupcion_programada": 3.0
+          "interrupcion_programada": 3.0,
+          "demanda_mw": 3.199
         },
         "Jun25": {
           "clasificacion": "A",
@@ -3107,7 +3302,8 @@
           "energia_cobrada": 1.32,
           "pct_servicio": 97.85,
           "pct_sin_servicio": 2.15,
-          "interrupcion_programada": 13.0
+          "interrupcion_programada": 13.0,
+          "demanda_mw": 2.944
         }
       },
       "score_pv": 46.9
@@ -3169,7 +3365,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 95.91,
           "pct_sin_servicio": 4.09,
-          "interrupcion_programada": 21.0
+          "interrupcion_programada": 21.0,
+          "demanda_mw": null
         },
         "Abr26": {
           "clasificacion": "D",
@@ -3181,7 +3378,8 @@
           "energia_cobrada": 0.86,
           "pct_servicio": 95.91,
           "pct_sin_servicio": 4.09,
-          "interrupcion_programada": 21.0
+          "interrupcion_programada": 21.0,
+          "demanda_mw": 5.694
         },
         "Mar26": {
           "clasificacion": "D",
@@ -3193,7 +3391,8 @@
           "energia_cobrada": 0.92,
           "pct_servicio": 97.06,
           "pct_sin_servicio": 2.94,
-          "interrupcion_programada": 12.0
+          "interrupcion_programada": 12.0,
+          "demanda_mw": 5.323
         },
         "Feb26": {
           "clasificacion": "D",
@@ -3205,7 +3404,8 @@
           "energia_cobrada": 0.84,
           "pct_servicio": 97.3,
           "pct_sin_servicio": 2.7,
-          "interrupcion_programada": 7.0
+          "interrupcion_programada": 7.0,
+          "demanda_mw": 5.298
         },
         "Ene26": {
           "clasificacion": "D",
@@ -3217,7 +3417,8 @@
           "energia_cobrada": 0.89,
           "pct_servicio": 98.33,
           "pct_sin_servicio": 1.67,
-          "interrupcion_programada": 7.0
+          "interrupcion_programada": 7.0,
+          "demanda_mw": 5.215
         },
         "Dic25": {
           "clasificacion": "D",
@@ -3229,7 +3430,8 @@
           "energia_cobrada": 0.9,
           "pct_servicio": 98.57,
           "pct_sin_servicio": 1.43,
-          "interrupcion_programada": 10.0
+          "interrupcion_programada": 10.0,
+          "demanda_mw": 5.538
         },
         "Nov25": {
           "clasificacion": "D",
@@ -3241,7 +3443,8 @@
           "energia_cobrada": 0.89,
           "pct_servicio": 97.42,
           "pct_sin_servicio": 2.58,
-          "interrupcion_programada": 16.0
+          "interrupcion_programada": 16.0,
+          "demanda_mw": 5.667
         },
         "Oct25": {
           "clasificacion": "D",
@@ -3253,7 +3456,8 @@
           "energia_cobrada": 1.0,
           "pct_servicio": 96.67,
           "pct_sin_servicio": 3.33,
-          "interrupcion_programada": 16.0
+          "interrupcion_programada": 16.0,
+          "demanda_mw": 5.86
         },
         "Sep25": {
           "clasificacion": "D",
@@ -3265,7 +3469,8 @@
           "energia_cobrada": 0.9,
           "pct_servicio": 96.79,
           "pct_sin_servicio": 3.21,
-          "interrupcion_programada": 9.0
+          "interrupcion_programada": 9.0,
+          "demanda_mw": 6.528
         },
         "Ago25": {
           "clasificacion": "D",
@@ -3277,7 +3482,8 @@
           "energia_cobrada": 0.86,
           "pct_servicio": 94.6,
           "pct_sin_servicio": 5.4,
-          "interrupcion_programada": 3.0
+          "interrupcion_programada": 3.0,
+          "demanda_mw": 6.492
         },
         "Jul25": {
           "clasificacion": "D",
@@ -3289,7 +3495,8 @@
           "energia_cobrada": 0.95,
           "pct_servicio": 97.28,
           "pct_sin_servicio": 2.72,
-          "interrupcion_programada": 13.0
+          "interrupcion_programada": 13.0,
+          "demanda_mw": 6.384
         },
         "Jun25": {
           "clasificacion": "A",
@@ -3301,7 +3508,8 @@
           "energia_cobrada": 0.78,
           "pct_servicio": 97.94,
           "pct_sin_servicio": 2.06,
-          "interrupcion_programada": 14.0
+          "interrupcion_programada": 14.0,
+          "demanda_mw": 6.097
         }
       },
       "score_pv": 78.0
@@ -3359,7 +3567,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 95.82,
           "pct_sin_servicio": 4.18,
-          "interrupcion_programada": 18.0
+          "interrupcion_programada": 18.0,
+          "demanda_mw": null
         },
         "Abr26": {
           "clasificacion": "D",
@@ -3371,7 +3580,8 @@
           "energia_cobrada": 0.79,
           "pct_servicio": 95.82,
           "pct_sin_servicio": 4.18,
-          "interrupcion_programada": 18.0
+          "interrupcion_programada": 18.0,
+          "demanda_mw": 3.319
         },
         "Mar26": {
           "clasificacion": "D",
@@ -3383,7 +3593,8 @@
           "energia_cobrada": 0.83,
           "pct_servicio": 96.5,
           "pct_sin_servicio": 3.5,
-          "interrupcion_programada": 16.0
+          "interrupcion_programada": 16.0,
+          "demanda_mw": 3.212
         },
         "Feb26": {
           "clasificacion": "D",
@@ -3395,7 +3606,8 @@
           "energia_cobrada": 0.83,
           "pct_servicio": 96.83,
           "pct_sin_servicio": 3.17,
-          "interrupcion_programada": 12.0
+          "interrupcion_programada": 12.0,
+          "demanda_mw": 3.185
         },
         "Ene26": {
           "clasificacion": "D",
@@ -3407,7 +3619,8 @@
           "energia_cobrada": 0.85,
           "pct_servicio": 96.98,
           "pct_sin_servicio": 3.02,
-          "interrupcion_programada": 11.0
+          "interrupcion_programada": 11.0,
+          "demanda_mw": 3.051
         },
         "Dic25": {
           "clasificacion": "D",
@@ -3419,7 +3632,8 @@
           "energia_cobrada": 0.86,
           "pct_servicio": 98.74,
           "pct_sin_servicio": 1.26,
-          "interrupcion_programada": 7.0
+          "interrupcion_programada": 7.0,
+          "demanda_mw": 3.293
         },
         "Nov25": {
           "clasificacion": "D",
@@ -3431,7 +3645,8 @@
           "energia_cobrada": 1.42,
           "pct_servicio": 96.43,
           "pct_sin_servicio": 3.57,
-          "interrupcion_programada": 4.0
+          "interrupcion_programada": 4.0,
+          "demanda_mw": 4.028
         },
         "Oct25": {
           "clasificacion": "D",
@@ -3443,7 +3658,8 @@
           "energia_cobrada": 1.55,
           "pct_servicio": 95.84,
           "pct_sin_servicio": 4.16,
-          "interrupcion_programada": 18.0
+          "interrupcion_programada": 18.0,
+          "demanda_mw": 4.691
         },
         "Sep25": {
           "clasificacion": "D",
@@ -3455,7 +3671,8 @@
           "energia_cobrada": 1.62,
           "pct_servicio": 96.69,
           "pct_sin_servicio": 3.31,
-          "interrupcion_programada": 9.0
+          "interrupcion_programada": 9.0,
+          "demanda_mw": 5.333
         },
         "Ago25": {
           "clasificacion": "D",
@@ -3467,7 +3684,8 @@
           "energia_cobrada": 1.44,
           "pct_servicio": 95.2,
           "pct_sin_servicio": 4.8,
-          "interrupcion_programada": 6.0
+          "interrupcion_programada": 6.0,
+          "demanda_mw": 5.565
         },
         "Jul25": {
           "clasificacion": "D",
@@ -3479,7 +3697,8 @@
           "energia_cobrada": 1.49,
           "pct_servicio": 96.44,
           "pct_sin_servicio": 3.56,
-          "interrupcion_programada": 10.0
+          "interrupcion_programada": 10.0,
+          "demanda_mw": 5.47
         },
         "Jun25": {
           "clasificacion": "A",
@@ -3491,7 +3710,8 @@
           "energia_cobrada": 1.38,
           "pct_servicio": 96.63,
           "pct_sin_servicio": 3.37,
-          "interrupcion_programada": 16.0
+          "interrupcion_programada": 16.0,
+          "demanda_mw": 5.0
         }
       },
       "score_pv": 55.2
@@ -3561,7 +3781,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 96.19,
           "pct_sin_servicio": 3.81,
-          "interrupcion_programada": 19.0
+          "interrupcion_programada": 19.0,
+          "demanda_mw": null
         },
         "Abr26": {
           "clasificacion": "C",
@@ -3573,7 +3794,8 @@
           "energia_cobrada": 2.08,
           "pct_servicio": 96.19,
           "pct_sin_servicio": 3.81,
-          "interrupcion_programada": 19.0
+          "interrupcion_programada": 19.0,
+          "demanda_mw": 3.306
         },
         "Mar26": {
           "clasificacion": "C",
@@ -3585,7 +3807,8 @@
           "energia_cobrada": 1.77,
           "pct_servicio": 97.5,
           "pct_sin_servicio": 2.5,
-          "interrupcion_programada": 12.0
+          "interrupcion_programada": 12.0,
+          "demanda_mw": 3.32
         },
         "Feb26": {
           "clasificacion": "C",
@@ -3597,7 +3820,8 @@
           "energia_cobrada": 1.64,
           "pct_servicio": 98.4,
           "pct_sin_servicio": 1.6,
-          "interrupcion_programada": 5.0
+          "interrupcion_programada": 5.0,
+          "demanda_mw": 3.244
         },
         "Ene26": {
           "clasificacion": "C",
@@ -3609,7 +3833,8 @@
           "energia_cobrada": 1.84,
           "pct_servicio": 99.38,
           "pct_sin_servicio": 0.62,
-          "interrupcion_programada": 3.0
+          "interrupcion_programada": 3.0,
+          "demanda_mw": 3.226
         },
         "Dic25": {
           "clasificacion": "C",
@@ -3621,7 +3846,8 @@
           "energia_cobrada": 1.82,
           "pct_servicio": 98.57,
           "pct_sin_servicio": 1.43,
-          "interrupcion_programada": 8.0
+          "interrupcion_programada": 8.0,
+          "demanda_mw": 3.226
         },
         "Nov25": {
           "clasificacion": "C",
@@ -3633,7 +3859,8 @@
           "energia_cobrada": 1.38,
           "pct_servicio": 96.25,
           "pct_sin_servicio": 3.75,
-          "interrupcion_programada": 13.0
+          "interrupcion_programada": 13.0,
+          "demanda_mw": 2.694
         },
         "Oct25": {
           "clasificacion": "C",
@@ -3645,7 +3872,8 @@
           "energia_cobrada": 1.59,
           "pct_servicio": 97.9,
           "pct_sin_servicio": 2.1,
-          "interrupcion_programada": 16.0
+          "interrupcion_programada": 16.0,
+          "demanda_mw": 2.312
         },
         "Sep25": {
           "clasificacion": "C",
@@ -3657,7 +3885,8 @@
           "energia_cobrada": 1.72,
           "pct_servicio": 96.43,
           "pct_sin_servicio": 3.57,
-          "interrupcion_programada": 19.0
+          "interrupcion_programada": 19.0,
+          "demanda_mw": 2.583
         },
         "Ago25": {
           "clasificacion": "C",
@@ -3669,7 +3898,8 @@
           "energia_cobrada": 1.41,
           "pct_servicio": 98.13,
           "pct_sin_servicio": 1.87,
-          "interrupcion_programada": 11.0
+          "interrupcion_programada": 11.0,
+          "demanda_mw": 2.809
         },
         "Jul25": {
           "clasificacion": "C",
@@ -3681,7 +3911,8 @@
           "energia_cobrada": 1.34,
           "pct_servicio": 97.63,
           "pct_sin_servicio": 2.37,
-          "interrupcion_programada": 11.0
+          "interrupcion_programada": 11.0,
+          "demanda_mw": 2.715
         },
         "Jun25": {
           "clasificacion": "A",
@@ -3693,7 +3924,8 @@
           "energia_cobrada": 1.23,
           "pct_servicio": 97.22,
           "pct_sin_servicio": 2.78,
-          "interrupcion_programada": 13.0
+          "interrupcion_programada": 13.0,
+          "demanda_mw": 2.556
         }
       },
       "score_pv": 50.2
@@ -3745,7 +3977,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 98.27,
           "pct_sin_servicio": 1.73,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         },
         "Nov23": {
           "clasificacion": "A",
@@ -3757,7 +3990,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 98.62,
           "pct_sin_servicio": 1.38,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         },
         "Oct23": {
           "clasificacion": "A",
@@ -3769,7 +4003,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 98.89,
           "pct_sin_servicio": 1.11,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         },
         "Sep23": {
           "clasificacion": "A",
@@ -3781,7 +4016,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 97.83,
           "pct_sin_servicio": 2.17,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         },
         "Ago23": {
           "clasificacion": "A",
@@ -3793,7 +4029,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 98.71,
           "pct_sin_servicio": 1.29,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         },
         "Jul23": {
           "clasificacion": "A",
@@ -3805,7 +4042,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 99.37,
           "pct_sin_servicio": 0.63,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         },
         "Jun23": {
           "clasificacion": "A",
@@ -3817,7 +4055,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 98.32,
           "pct_sin_servicio": 1.68,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         },
         "May23": {
           "clasificacion": "A",
@@ -3829,7 +4068,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 98.55,
           "pct_sin_servicio": 1.45,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         },
         "Abr23": {
           "clasificacion": "A",
@@ -3841,7 +4081,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 98.7,
           "pct_sin_servicio": 1.3,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         },
         "Mar23": {
           "clasificacion": "A",
@@ -3853,7 +4094,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 99.68,
           "pct_sin_servicio": 0.32,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         },
         "Feb23": {
           "clasificacion": "A",
@@ -3865,7 +4107,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 98.64,
           "pct_sin_servicio": 1.36,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         },
         "Ene23": {
           "clasificacion": "A",
@@ -3877,7 +4120,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 99.34,
           "pct_sin_servicio": 0.66,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         }
       },
       "score_pv": 18.0
@@ -3923,7 +4167,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 99.49,
           "pct_sin_servicio": 0.51,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         },
         "Abr26": {
           "clasificacion": "C",
@@ -3935,7 +4180,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 99.49,
           "pct_sin_servicio": 0.51,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         },
         "Mar26": {
           "clasificacion": "C",
@@ -3947,7 +4193,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 99.44,
           "pct_sin_servicio": 0.56,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         },
         "Feb26": {
           "clasificacion": "C",
@@ -3959,7 +4206,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 99.7,
           "pct_sin_servicio": 0.3,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         },
         "Ene26": {
           "clasificacion": "C",
@@ -3971,7 +4219,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 99.96,
           "pct_sin_servicio": 0.04,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         },
         "Dic25": {
           "clasificacion": "C",
@@ -3983,7 +4232,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 100.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         }
       },
       "score_pv": 17.7
@@ -4038,7 +4288,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 0.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         },
         "Mar26": {
           "clasificacion": "A",
@@ -4050,7 +4301,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 0.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         },
         "Feb26": {
           "clasificacion": "A",
@@ -4062,7 +4314,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 0.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         },
         "Ene26": {
           "clasificacion": "A",
@@ -4074,7 +4327,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 0.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         },
         "Dic25": {
           "clasificacion": "A",
@@ -4086,7 +4340,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 0.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         },
         "Nov25": {
           "clasificacion": "A",
@@ -4098,7 +4353,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 0.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         },
         "Oct25": {
           "clasificacion": "A",
@@ -4110,7 +4366,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 0.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         },
         "Sep25": {
           "clasificacion": "A",
@@ -4122,7 +4379,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 0.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         },
         "Ago25": {
           "clasificacion": "A",
@@ -4134,7 +4392,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 0.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         },
         "Jul25": {
           "clasificacion": "A",
@@ -4146,7 +4405,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 0.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         },
         "Jun25": {
           "clasificacion": "A",
@@ -4158,7 +4418,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 0.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         },
         "May25": {
           "clasificacion": "A",
@@ -4170,7 +4431,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 0.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         }
       },
       "score_pv": 37.6
@@ -4223,7 +4485,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 99.88,
           "pct_sin_servicio": 0.12,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": 0.069
         },
         "Mar22": {
           "clasificacion": "C",
@@ -4235,7 +4498,8 @@
           "energia_cobrada": 0.03,
           "pct_servicio": 99.86,
           "pct_sin_servicio": 0.14,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": 0.094
         },
         "Feb22": {
           "clasificacion": "C",
@@ -4247,7 +4511,8 @@
           "energia_cobrada": 0.06,
           "pct_servicio": 99.7,
           "pct_sin_servicio": 0.3,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": 0.089
         },
         "Ene22": {
           "clasificacion": "C",
@@ -4259,7 +4524,8 @@
           "energia_cobrada": 0.06,
           "pct_servicio": 99.73,
           "pct_sin_servicio": 0.27,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": 0.134
         },
         "Dic21": {
           "clasificacion": "C",
@@ -4271,7 +4537,8 @@
           "energia_cobrada": 0.06,
           "pct_servicio": 100.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": 0.134
         },
         "Nov21": {
           "clasificacion": "C",
@@ -4283,7 +4550,8 @@
           "energia_cobrada": 0.05,
           "pct_servicio": 99.91,
           "pct_sin_servicio": 0.09,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": 0.139
         },
         "Oct21": {
           "clasificacion": "C",
@@ -4295,7 +4563,8 @@
           "energia_cobrada": 0.2,
           "pct_servicio": 99.34,
           "pct_sin_servicio": 0.66,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": 0.161
         },
         "Sep21": {
           "clasificacion": "C",
@@ -4307,7 +4576,8 @@
           "energia_cobrada": 0.18,
           "pct_servicio": 93.36,
           "pct_sin_servicio": 6.64,
-          "interrupcion_programada": 32.0
+          "interrupcion_programada": 32.0,
+          "demanda_mw": 0.417
         },
         "Ago21": {
           "clasificacion": "C",
@@ -4319,7 +4589,8 @@
           "energia_cobrada": 0.25,
           "pct_servicio": 93.11,
           "pct_sin_servicio": 6.89,
-          "interrupcion_programada": 58.0
+          "interrupcion_programada": 58.0,
+          "demanda_mw": 0.726
         },
         "Jul21": {
           "clasificacion": "C",
@@ -4331,7 +4602,8 @@
           "energia_cobrada": 0.3,
           "pct_servicio": 91.02,
           "pct_sin_servicio": 8.98,
-          "interrupcion_programada": 50.0
+          "interrupcion_programada": 50.0,
+          "demanda_mw": 0.806
         },
         "Jun21": {
           "clasificacion": "C",
@@ -4343,7 +4615,8 @@
           "energia_cobrada": 0.26,
           "pct_servicio": 98.08,
           "pct_sin_servicio": 1.92,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": 0.833
         },
         "May21": {
           "clasificacion": "C",
@@ -4355,7 +4628,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 98.48,
           "pct_sin_servicio": 1.52,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         }
       },
       "score_pv": 30.6
@@ -4409,7 +4683,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 97.72,
           "pct_sin_servicio": 2.28,
-          "interrupcion_programada": 5.0
+          "interrupcion_programada": 5.0,
+          "demanda_mw": null
         },
         "Abr26": {
           "clasificacion": "C",
@@ -4421,7 +4696,8 @@
           "energia_cobrada": 0.27,
           "pct_servicio": 97.72,
           "pct_sin_servicio": 2.28,
-          "interrupcion_programada": 5.0
+          "interrupcion_programada": 5.0,
+          "demanda_mw": 0.625
         },
         "Mar26": {
           "clasificacion": "C",
@@ -4433,7 +4709,8 @@
           "energia_cobrada": 0.28,
           "pct_servicio": 96.97,
           "pct_sin_servicio": 3.03,
-          "interrupcion_programada": 15.0
+          "interrupcion_programada": 15.0,
+          "demanda_mw": 0.605
         },
         "Feb26": {
           "clasificacion": "C",
@@ -4445,7 +4722,8 @@
           "energia_cobrada": 0.26,
           "pct_servicio": 96.95,
           "pct_sin_servicio": 3.05,
-          "interrupcion_programada": 12.0
+          "interrupcion_programada": 12.0,
+          "demanda_mw": 0.58
         },
         "Ene26": {
           "clasificacion": "C",
@@ -4457,7 +4735,8 @@
           "energia_cobrada": 0.26,
           "pct_servicio": 97.85,
           "pct_sin_servicio": 2.15,
-          "interrupcion_programada": 11.0
+          "interrupcion_programada": 11.0,
+          "demanda_mw": 0.605
         },
         "Dic25": {
           "clasificacion": "C",
@@ -4469,7 +4748,8 @@
           "energia_cobrada": 0.27,
           "pct_servicio": 95.4,
           "pct_sin_servicio": 4.6,
-          "interrupcion_programada": 8.0
+          "interrupcion_programada": 8.0,
+          "demanda_mw": 0.605
         },
         "Nov25": {
           "clasificacion": "C",
@@ -4481,7 +4761,8 @@
           "energia_cobrada": 0.28,
           "pct_servicio": 98.26,
           "pct_sin_servicio": 1.74,
-          "interrupcion_programada": 3.0
+          "interrupcion_programada": 3.0,
+          "demanda_mw": 0.639
         },
         "Oct25": {
           "clasificacion": "C",
@@ -4493,7 +4774,8 @@
           "energia_cobrada": 0.3,
           "pct_servicio": 97.72,
           "pct_sin_servicio": 2.28,
-          "interrupcion_programada": 4.0
+          "interrupcion_programada": 4.0,
+          "demanda_mw": 0.672
         },
         "Sep25": {
           "clasificacion": "C",
@@ -4505,7 +4787,8 @@
           "energia_cobrada": 0.31,
           "pct_servicio": 95.76,
           "pct_sin_servicio": 4.24,
-          "interrupcion_programada": 16.0
+          "interrupcion_programada": 16.0,
+          "demanda_mw": 0.694
         },
         "Ago25": {
           "clasificacion": "C",
@@ -4517,7 +4800,8 @@
           "energia_cobrada": 0.32,
           "pct_servicio": 96.55,
           "pct_sin_servicio": 3.45,
-          "interrupcion_programada": 8.0
+          "interrupcion_programada": 8.0,
+          "demanda_mw": 0.739
         },
         "Jul25": {
           "clasificacion": "C",
@@ -4529,7 +4813,8 @@
           "energia_cobrada": 0.21,
           "pct_servicio": 95.45,
           "pct_sin_servicio": 4.55,
-          "interrupcion_programada": 11.0
+          "interrupcion_programada": 11.0,
+          "demanda_mw": 0.739
         },
         "Jun25": {
           "clasificacion": "A",
@@ -4541,7 +4826,8 @@
           "energia_cobrada": 0.2,
           "pct_servicio": 95.91,
           "pct_sin_servicio": 4.09,
-          "interrupcion_programada": 16.0
+          "interrupcion_programada": 16.0,
+          "demanda_mw": 0.681
         }
       },
       "score_pv": 28.3
@@ -4593,7 +4879,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 99.32,
           "pct_sin_servicio": 0.68,
-          "interrupcion_programada": 139.0
+          "interrupcion_programada": 139.0,
+          "demanda_mw": null
         },
         "Ene17": {
           "clasificacion": "B",
@@ -4605,7 +4892,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 100.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 139.0
+          "interrupcion_programada": 139.0,
+          "demanda_mw": null
         },
         "Dic16": {
           "clasificacion": "B",
@@ -4617,7 +4905,8 @@
           "energia_cobrada": 0.08,
           "pct_servicio": 100.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 145.0
+          "interrupcion_programada": 145.0,
+          "demanda_mw": 0.161
         },
         "Nov16": {
           "clasificacion": "B",
@@ -4629,7 +4918,8 @@
           "energia_cobrada": 0.07,
           "pct_servicio": 100.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 136.0
+          "interrupcion_programada": 136.0,
+          "demanda_mw": 0.181
         },
         "Oct16": {
           "clasificacion": "B",
@@ -4641,7 +4931,8 @@
           "energia_cobrada": 0.07,
           "pct_servicio": 90.86,
           "pct_sin_servicio": 9.14,
-          "interrupcion_programada": 145.0
+          "interrupcion_programada": 145.0,
+          "demanda_mw": 0.148
         },
         "Sep16": {
           "clasificacion": "B",
@@ -4653,7 +4944,8 @@
           "energia_cobrada": 0.07,
           "pct_servicio": 79.47,
           "pct_sin_servicio": 20.53,
-          "interrupcion_programada": 142.0
+          "interrupcion_programada": 142.0,
+          "demanda_mw": 0.167
         },
         "Ago16": {
           "clasificacion": "B",
@@ -4665,7 +4957,8 @@
           "energia_cobrada": 0.07,
           "pct_servicio": 83.98,
           "pct_sin_servicio": 16.02,
-          "interrupcion_programada": 148.0
+          "interrupcion_programada": 148.0,
+          "demanda_mw": 0.161
         },
         "Jul16": {
           "clasificacion": "B",
@@ -4677,7 +4970,8 @@
           "energia_cobrada": 0.08,
           "pct_servicio": 79.1,
           "pct_sin_servicio": 20.9,
-          "interrupcion_programada": 136.0
+          "interrupcion_programada": 136.0,
+          "demanda_mw": 0.175
         },
         "Jun16": {
           "clasificacion": "B",
@@ -4689,7 +4983,8 @@
           "energia_cobrada": 0.06,
           "pct_servicio": 83.78,
           "pct_sin_servicio": 16.22,
-          "interrupcion_programada": 111.0
+          "interrupcion_programada": 111.0,
+          "demanda_mw": 0.167
         },
         "May16": {
           "clasificacion": "B",
@@ -4701,7 +4996,8 @@
           "energia_cobrada": 0.1,
           "pct_servicio": 91.0,
           "pct_sin_servicio": 9.0,
-          "interrupcion_programada": 54.0
+          "interrupcion_programada": 54.0,
+          "demanda_mw": 0.175
         },
         "Abr16": {
           "clasificacion": "B",
@@ -4713,7 +5009,8 @@
           "energia_cobrada": 0.1,
           "pct_servicio": 76.45,
           "pct_sin_servicio": 23.55,
-          "interrupcion_programada": 142.0
+          "interrupcion_programada": 142.0,
+          "demanda_mw": 0.153
         },
         "Mar16": {
           "clasificacion": "B",
@@ -4725,7 +5022,8 @@
           "energia_cobrada": 0.08,
           "pct_servicio": 78.92,
           "pct_sin_servicio": 21.08,
-          "interrupcion_programada": 145.0
+          "interrupcion_programada": 145.0,
+          "demanda_mw": 0.134
         }
       },
       "score_pv": null
@@ -4808,7 +5106,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 95.62,
           "pct_sin_servicio": 4.38,
-          "interrupcion_programada": 12.0
+          "interrupcion_programada": 12.0,
+          "demanda_mw": null
         },
         "Abr26": {
           "clasificacion": "D",
@@ -4820,7 +5119,8 @@
           "energia_cobrada": 1.09,
           "pct_servicio": 95.62,
           "pct_sin_servicio": 4.38,
-          "interrupcion_programada": 12.0
+          "interrupcion_programada": 12.0,
+          "demanda_mw": 3.444
         },
         "Mar26": {
           "clasificacion": "D",
@@ -4832,7 +5132,8 @@
           "energia_cobrada": 1.14,
           "pct_servicio": 95.73,
           "pct_sin_servicio": 4.27,
-          "interrupcion_programada": 15.0
+          "interrupcion_programada": 15.0,
+          "demanda_mw": 3.374
         },
         "Feb26": {
           "clasificacion": "D",
@@ -4844,7 +5145,8 @@
           "energia_cobrada": 1.11,
           "pct_servicio": 97.2,
           "pct_sin_servicio": 2.8,
-          "interrupcion_programada": 12.0
+          "interrupcion_programada": 12.0,
+          "demanda_mw": 3.363
         },
         "Ene26": {
           "clasificacion": "D",
@@ -4856,7 +5158,8 @@
           "energia_cobrada": 1.09,
           "pct_servicio": 97.29,
           "pct_sin_servicio": 2.71,
-          "interrupcion_programada": 11.0
+          "interrupcion_programada": 11.0,
+          "demanda_mw": 3.347
         },
         "Dic25": {
           "clasificacion": "D",
@@ -4868,7 +5171,8 @@
           "energia_cobrada": 1.1,
           "pct_servicio": 95.67,
           "pct_sin_servicio": 4.33,
-          "interrupcion_programada": 8.0
+          "interrupcion_programada": 8.0,
+          "demanda_mw": 3.522
         },
         "Nov25": {
           "clasificacion": "D",
@@ -4880,7 +5184,8 @@
           "energia_cobrada": 1.19,
           "pct_servicio": 96.65,
           "pct_sin_servicio": 3.35,
-          "interrupcion_programada": 9.0
+          "interrupcion_programada": 9.0,
+          "demanda_mw": 3.611
         },
         "Oct25": {
           "clasificacion": "D",
@@ -4892,7 +5197,8 @@
           "energia_cobrada": 1.36,
           "pct_servicio": 95.19,
           "pct_sin_servicio": 4.81,
-          "interrupcion_programada": 7.0
+          "interrupcion_programada": 7.0,
+          "demanda_mw": 3.871
         },
         "Sep25": {
           "clasificacion": "D",
@@ -4904,7 +5210,8 @@
           "energia_cobrada": 1.3,
           "pct_servicio": 93.81,
           "pct_sin_servicio": 6.19,
-          "interrupcion_programada": 16.0
+          "interrupcion_programada": 16.0,
+          "demanda_mw": 4.042
         },
         "Ago25": {
           "clasificacion": "D",
@@ -4916,7 +5223,8 @@
           "energia_cobrada": 1.43,
           "pct_servicio": 95.14,
           "pct_sin_servicio": 4.86,
-          "interrupcion_programada": 8.0
+          "interrupcion_programada": 8.0,
+          "demanda_mw": 4.543
         },
         "Jul25": {
           "clasificacion": "D",
@@ -4928,7 +5236,8 @@
           "energia_cobrada": 1.24,
           "pct_servicio": 94.81,
           "pct_sin_servicio": 5.19,
-          "interrupcion_programada": 11.0
+          "interrupcion_programada": 11.0,
+          "demanda_mw": 4.462
         },
         "Jun25": {
           "clasificacion": "A",
@@ -4940,7 +5249,8 @@
           "energia_cobrada": 1.26,
           "pct_servicio": 96.0,
           "pct_sin_servicio": 4.0,
-          "interrupcion_programada": 16.0
+          "interrupcion_programada": 16.0,
+          "demanda_mw": 4.208
         }
       },
       "score_pv": 55.3
@@ -4996,7 +5306,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 0.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         },
         "Jul21": {
           "clasificacion": "C",
@@ -5008,7 +5319,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 0.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         },
         "Jun21": {
           "clasificacion": "C",
@@ -5020,7 +5332,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 0.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         },
         "Mar21": {
           "clasificacion": "C",
@@ -5032,7 +5345,8 @@
           "energia_cobrada": 0.1,
           "pct_servicio": 95.62,
           "pct_sin_servicio": 4.38,
-          "interrupcion_programada": 62.0
+          "interrupcion_programada": 62.0,
+          "demanda_mw": 0.202
         },
         "Feb21": {
           "clasificacion": "C",
@@ -5044,7 +5358,8 @@
           "energia_cobrada": 0.1,
           "pct_servicio": 93.88,
           "pct_sin_servicio": 6.12,
-          "interrupcion_programada": 44.0
+          "interrupcion_programada": 44.0,
+          "demanda_mw": 0.193
         },
         "Ene21": {
           "clasificacion": "C",
@@ -5056,7 +5371,8 @@
           "energia_cobrada": 0.09,
           "pct_servicio": 96.72,
           "pct_sin_servicio": 3.28,
-          "interrupcion_programada": 39.0
+          "interrupcion_programada": 39.0,
+          "demanda_mw": 0.202
         },
         "Dic20": {
           "clasificacion": "C",
@@ -5068,7 +5384,8 @@
           "energia_cobrada": 0.1,
           "pct_servicio": 93.03,
           "pct_sin_servicio": 6.97,
-          "interrupcion_programada": 58.0
+          "interrupcion_programada": 58.0,
+          "demanda_mw": 0.202
         },
         "Nov20": {
           "clasificacion": "C",
@@ -5080,7 +5397,8 @@
           "energia_cobrada": 0.1,
           "pct_servicio": 97.99,
           "pct_sin_servicio": 2.01,
-          "interrupcion_programada": 9.0
+          "interrupcion_programada": 9.0,
+          "demanda_mw": 0.208
         },
         "Oct20": {
           "clasificacion": "C",
@@ -5092,7 +5410,8 @@
           "energia_cobrada": 0.12,
           "pct_servicio": 98.7,
           "pct_sin_servicio": 1.3,
-          "interrupcion_programada": 26.0
+          "interrupcion_programada": 26.0,
+          "demanda_mw": 0.228
         },
         "Sep20": {
           "clasificacion": "C",
@@ -5104,7 +5423,8 @@
           "energia_cobrada": 0.08,
           "pct_servicio": 88.87,
           "pct_sin_servicio": 11.13,
-          "interrupcion_programada": 76.0
+          "interrupcion_programada": 76.0,
+          "demanda_mw": 0.222
         },
         "Ago20": {
           "clasificacion": "C",
@@ -5116,7 +5436,8 @@
           "energia_cobrada": 0.12,
           "pct_servicio": 91.17,
           "pct_sin_servicio": 8.83,
-          "interrupcion_programada": 88.0
+          "interrupcion_programada": 88.0,
+          "demanda_mw": 0.215
         },
         "Jul20": {
           "clasificacion": "C",
@@ -5128,7 +5449,8 @@
           "energia_cobrada": 0.12,
           "pct_servicio": 89.95,
           "pct_sin_servicio": 10.05,
-          "interrupcion_programada": 99.0
+          "interrupcion_programada": 99.0,
+          "demanda_mw": 0.228
         }
       },
       "score_pv": 25.3
@@ -5182,7 +5504,8 @@
           "energia_cobrada": 0.03,
           "pct_servicio": 75.33,
           "pct_sin_servicio": 24.67,
-          "interrupcion_programada": 296.78
+          "interrupcion_programada": 296.78,
+          "demanda_mw": 0.067
         },
         "Abr18": {
           "clasificacion": "D",
@@ -5194,7 +5517,8 @@
           "energia_cobrada": 0.02,
           "pct_servicio": 98.53,
           "pct_sin_servicio": 1.47,
-          "interrupcion_programada": 291.76
+          "interrupcion_programada": 291.76,
+          "demanda_mw": 0.069
         },
         "Mar18": {
           "clasificacion": "D",
@@ -5206,7 +5530,8 @@
           "energia_cobrada": 0.02,
           "pct_servicio": 92.7,
           "pct_sin_servicio": 7.3,
-          "interrupcion_programada": 281.96
+          "interrupcion_programada": 281.96,
+          "demanda_mw": 0.067
         },
         "Feb18": {
           "clasificacion": "D",
@@ -5218,7 +5543,8 @@
           "energia_cobrada": 0.03,
           "pct_servicio": 89.24,
           "pct_sin_servicio": 10.76,
-          "interrupcion_programada": 251.0
+          "interrupcion_programada": 251.0,
+          "demanda_mw": 0.06
         },
         "Ene18": {
           "clasificacion": "D",
@@ -5230,7 +5556,8 @@
           "energia_cobrada": 0.02,
           "pct_servicio": 87.18,
           "pct_sin_servicio": 12.82,
-          "interrupcion_programada": 257.0
+          "interrupcion_programada": 257.0,
+          "demanda_mw": 0.067
         },
         "Dic17": {
           "clasificacion": "D",
@@ -5242,7 +5569,8 @@
           "energia_cobrada": 0.02,
           "pct_servicio": 92.48,
           "pct_sin_servicio": 7.52,
-          "interrupcion_programada": 251.0
+          "interrupcion_programada": 251.0,
+          "demanda_mw": 0.067
         },
         "Nov17": {
           "clasificacion": "D",
@@ -5254,7 +5582,8 @@
           "energia_cobrada": 0.02,
           "pct_servicio": 88.34,
           "pct_sin_servicio": 11.66,
-          "interrupcion_programada": 284.99
+          "interrupcion_programada": 284.99,
+          "demanda_mw": 0.056
         },
         "Oct17": {
           "clasificacion": "D",
@@ -5266,7 +5595,8 @@
           "energia_cobrada": 0.03,
           "pct_servicio": 90.74,
           "pct_sin_servicio": 9.26,
-          "interrupcion_programada": 288.0
+          "interrupcion_programada": 288.0,
+          "demanda_mw": 0.054
         },
         "Sep17": {
           "clasificacion": "D",
@@ -5278,7 +5608,8 @@
           "energia_cobrada": 0.03,
           "pct_servicio": 85.62,
           "pct_sin_servicio": 14.38,
-          "interrupcion_programada": 252.0
+          "interrupcion_programada": 252.0,
+          "demanda_mw": 0.069
         },
         "Ago17": {
           "clasificacion": "D",
@@ -5290,7 +5621,8 @@
           "energia_cobrada": 0.02,
           "pct_servicio": 84.56,
           "pct_sin_servicio": 15.44,
-          "interrupcion_programada": 283.99
+          "interrupcion_programada": 283.99,
+          "demanda_mw": 0.067
         },
         "Jul17": {
           "clasificacion": "D",
@@ -5302,7 +5634,8 @@
           "energia_cobrada": 0.02,
           "pct_servicio": 75.52,
           "pct_sin_servicio": 24.48,
-          "interrupcion_programada": 287.0
+          "interrupcion_programada": 287.0,
+          "demanda_mw": 0.067
         },
         "Jun17": {
           "clasificacion": "D",
@@ -5314,7 +5647,8 @@
           "energia_cobrada": 0.02,
           "pct_servicio": 80.72,
           "pct_sin_servicio": 19.28,
-          "interrupcion_programada": 305.0
+          "interrupcion_programada": 305.0,
+          "demanda_mw": 0.069
         }
       },
       "score_pv": 29.2
@@ -5369,7 +5703,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 98.02,
           "pct_sin_servicio": 1.98,
-          "interrupcion_programada": 5.0
+          "interrupcion_programada": 5.0,
+          "demanda_mw": null
         },
         "Abr26": {
           "clasificacion": "D",
@@ -5381,7 +5716,8 @@
           "energia_cobrada": 0.22,
           "pct_servicio": 98.02,
           "pct_sin_servicio": 1.98,
-          "interrupcion_programada": 5.0
+          "interrupcion_programada": 5.0,
+          "demanda_mw": 1.028
         },
         "Mar26": {
           "clasificacion": "D",
@@ -5393,7 +5729,8 @@
           "energia_cobrada": 0.21,
           "pct_servicio": 99.42,
           "pct_sin_servicio": 0.58,
-          "interrupcion_programada": 3.0
+          "interrupcion_programada": 3.0,
+          "demanda_mw": 0.995
         },
         "Feb26": {
           "clasificacion": "D",
@@ -5405,7 +5742,8 @@
           "energia_cobrada": 0.25,
           "pct_servicio": 98.7,
           "pct_sin_servicio": 1.3,
-          "interrupcion_programada": 3.0
+          "interrupcion_programada": 3.0,
+          "demanda_mw": 0.967
         },
         "Ene26": {
           "clasificacion": "D",
@@ -5417,7 +5755,8 @@
           "energia_cobrada": 0.21,
           "pct_servicio": 97.95,
           "pct_sin_servicio": 2.05,
-          "interrupcion_programada": 6.0
+          "interrupcion_programada": 6.0,
+          "demanda_mw": 0.914
         },
         "Dic25": {
           "clasificacion": "D",
@@ -5429,7 +5768,8 @@
           "energia_cobrada": 0.2,
           "pct_servicio": 98.85,
           "pct_sin_servicio": 1.15,
-          "interrupcion_programada": 7.0
+          "interrupcion_programada": 7.0,
+          "demanda_mw": 0.995
         },
         "Nov25": {
           "clasificacion": "D",
@@ -5441,7 +5781,8 @@
           "energia_cobrada": 0.22,
           "pct_servicio": 96.99,
           "pct_sin_servicio": 3.01,
-          "interrupcion_programada": 11.0
+          "interrupcion_programada": 11.0,
+          "demanda_mw": 1.0
         },
         "Oct25": {
           "clasificacion": "D",
@@ -5453,7 +5794,8 @@
           "energia_cobrada": 0.26,
           "pct_servicio": 96.3,
           "pct_sin_servicio": 3.7,
-          "interrupcion_programada": 22.0
+          "interrupcion_programada": 22.0,
+          "demanda_mw": 1.008
         },
         "Sep25": {
           "clasificacion": "D",
@@ -5465,7 +5807,8 @@
           "energia_cobrada": 0.25,
           "pct_servicio": 96.22,
           "pct_sin_servicio": 3.78,
-          "interrupcion_programada": 11.0
+          "interrupcion_programada": 11.0,
+          "demanda_mw": 1.125
         },
         "Ago25": {
           "clasificacion": "D",
@@ -5477,7 +5820,8 @@
           "energia_cobrada": 0.25,
           "pct_servicio": 95.85,
           "pct_sin_servicio": 4.15,
-          "interrupcion_programada": 3.0
+          "interrupcion_programada": 3.0,
+          "demanda_mw": 1.196
         },
         "Jul25": {
           "clasificacion": "D",
@@ -5489,7 +5833,8 @@
           "energia_cobrada": 0.26,
           "pct_servicio": 97.67,
           "pct_sin_servicio": 2.33,
-          "interrupcion_programada": 7.0
+          "interrupcion_programada": 7.0,
+          "demanda_mw": 1.196
         },
         "Jun25": {
           "clasificacion": "A",
@@ -5501,7 +5846,8 @@
           "energia_cobrada": 0.24,
           "pct_servicio": 97.72,
           "pct_sin_servicio": 2.28,
-          "interrupcion_programada": 12.0
+          "interrupcion_programada": 12.0,
+          "demanda_mw": 1.153
         }
       },
       "score_pv": 35.4
@@ -5556,7 +5902,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 58.41,
           "pct_sin_servicio": 41.59,
-          "interrupcion_programada": 270.0
+          "interrupcion_programada": 270.0,
+          "demanda_mw": null
         },
         "Oct16": {
           "clasificacion": "C",
@@ -5568,7 +5915,8 @@
           "energia_cobrada": 0.13,
           "pct_servicio": 58.66,
           "pct_sin_servicio": 41.34,
-          "interrupcion_programada": 278.99
+          "interrupcion_programada": 278.99,
+          "demanda_mw": 0.578
         },
         "Sep16": {
           "clasificacion": "C",
@@ -5580,7 +5928,8 @@
           "energia_cobrada": 0.19,
           "pct_servicio": 60.3,
           "pct_sin_servicio": 39.7,
-          "interrupcion_programada": 270.0
+          "interrupcion_programada": 270.0,
+          "demanda_mw": 0.597
         },
         "Ago16": {
           "clasificacion": "C",
@@ -5592,7 +5941,8 @@
           "energia_cobrada": 0.12,
           "pct_servicio": 58.46,
           "pct_sin_servicio": 41.54,
-          "interrupcion_programada": 274.0
+          "interrupcion_programada": 274.0,
+          "demanda_mw": 0.605
         },
         "Jul16": {
           "clasificacion": "C",
@@ -5604,7 +5954,8 @@
           "energia_cobrada": 0.13,
           "pct_servicio": 57.25,
           "pct_sin_servicio": 42.75,
-          "interrupcion_programada": 276.99
+          "interrupcion_programada": 276.99,
+          "demanda_mw": 0.578
         },
         "Jun16": {
           "clasificacion": "C",
@@ -5616,7 +5967,8 @@
           "energia_cobrada": 0.12,
           "pct_servicio": 64.61,
           "pct_sin_servicio": 35.39,
-          "interrupcion_programada": 227.0
+          "interrupcion_programada": 227.0,
+          "demanda_mw": 0.611
         },
         "May16": {
           "clasificacion": "C",
@@ -5628,7 +5980,8 @@
           "energia_cobrada": 0.12,
           "pct_servicio": 87.72,
           "pct_sin_servicio": 12.28,
-          "interrupcion_programada": 91.0
+          "interrupcion_programada": 91.0,
+          "demanda_mw": 0.78
         },
         "Abr16": {
           "clasificacion": "C",
@@ -5640,7 +5993,8 @@
           "energia_cobrada": 0.15,
           "pct_servicio": 58.44,
           "pct_sin_servicio": 41.56,
-          "interrupcion_programada": 269.0
+          "interrupcion_programada": 269.0,
+          "demanda_mw": 0.556
         },
         "Mar16": {
           "clasificacion": "C",
@@ -5652,7 +6006,8 @@
           "energia_cobrada": 0.12,
           "pct_servicio": 61.19,
           "pct_sin_servicio": 38.81,
-          "interrupcion_programada": 257.0
+          "interrupcion_programada": 257.0,
+          "demanda_mw": 0.578
         },
         "Feb16": {
           "clasificacion": "C",
@@ -5664,7 +6019,8 @@
           "energia_cobrada": 0.13,
           "pct_servicio": 65.39,
           "pct_sin_servicio": 34.61,
-          "interrupcion_programada": 241.99
+          "interrupcion_programada": 241.99,
+          "demanda_mw": 0.56
         },
         "Ene16": {
           "clasificacion": "C",
@@ -5676,7 +6032,8 @@
           "energia_cobrada": 0.12,
           "pct_servicio": 62.79,
           "pct_sin_servicio": 37.21,
-          "interrupcion_programada": 256.99
+          "interrupcion_programada": 256.99,
+          "demanda_mw": 0.551
         },
         "Dic15": {
           "clasificacion": "C",
@@ -5688,7 +6045,8 @@
           "energia_cobrada": 0.14,
           "pct_servicio": 60.04,
           "pct_sin_servicio": 39.96,
-          "interrupcion_programada": 270.0
+          "interrupcion_programada": 270.0,
+          "demanda_mw": 0.551
         }
       },
       "score_pv": 40.2
@@ -5740,7 +6098,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 96.01,
           "pct_sin_servicio": 3.99,
-          "interrupcion_programada": 16.0
+          "interrupcion_programada": 16.0,
+          "demanda_mw": null
         },
         "Abr26": {
           "clasificacion": "D",
@@ -5752,7 +6111,8 @@
           "energia_cobrada": 0.26,
           "pct_servicio": 96.01,
           "pct_sin_servicio": 3.99,
-          "interrupcion_programada": 16.0
+          "interrupcion_programada": 16.0,
+          "demanda_mw": 0.75
         },
         "Mar26": {
           "clasificacion": "D",
@@ -5764,7 +6124,8 @@
           "energia_cobrada": 0.23,
           "pct_servicio": 98.81,
           "pct_sin_servicio": 1.19,
-          "interrupcion_programada": 3.0
+          "interrupcion_programada": 3.0,
+          "demanda_mw": 0.672
         },
         "Feb26": {
           "clasificacion": "D",
@@ -5776,7 +6137,8 @@
           "energia_cobrada": 0.23,
           "pct_servicio": 98.3,
           "pct_sin_servicio": 1.7,
-          "interrupcion_programada": 6.0
+          "interrupcion_programada": 6.0,
+          "demanda_mw": 0.685
         },
         "Ene26": {
           "clasificacion": "D",
@@ -5788,7 +6150,8 @@
           "energia_cobrada": 0.22,
           "pct_servicio": 97.74,
           "pct_sin_servicio": 2.26,
-          "interrupcion_programada": 11.0
+          "interrupcion_programada": 11.0,
+          "demanda_mw": 0.699
         },
         "Dic25": {
           "clasificacion": "D",
@@ -5800,7 +6163,8 @@
           "energia_cobrada": 0.18,
           "pct_servicio": 96.12,
           "pct_sin_servicio": 3.88,
-          "interrupcion_programada": 8.0
+          "interrupcion_programada": 8.0,
+          "demanda_mw": 0.726
         },
         "Nov25": {
           "clasificacion": "D",
@@ -5812,7 +6176,8 @@
           "energia_cobrada": 0.22,
           "pct_servicio": 98.03,
           "pct_sin_servicio": 1.97,
-          "interrupcion_programada": 6.0
+          "interrupcion_programada": 6.0,
+          "demanda_mw": 0.778
         },
         "Oct25": {
           "clasificacion": "D",
@@ -5824,7 +6189,8 @@
           "energia_cobrada": 0.24,
           "pct_servicio": 98.47,
           "pct_sin_servicio": 1.53,
-          "interrupcion_programada": 7.0
+          "interrupcion_programada": 7.0,
+          "demanda_mw": 0.806
         },
         "Sep25": {
           "clasificacion": "D",
@@ -5836,7 +6202,8 @@
           "energia_cobrada": 0.25,
           "pct_servicio": 96.61,
           "pct_sin_servicio": 3.39,
-          "interrupcion_programada": 16.0
+          "interrupcion_programada": 16.0,
+          "demanda_mw": 0.903
         },
         "Ago25": {
           "clasificacion": "D",
@@ -5848,7 +6215,8 @@
           "energia_cobrada": 0.23,
           "pct_servicio": 95.54,
           "pct_sin_servicio": 4.46,
-          "interrupcion_programada": 8.0
+          "interrupcion_programada": 8.0,
+          "demanda_mw": 0.954
         },
         "Jul25": {
           "clasificacion": "D",
@@ -5860,7 +6228,8 @@
           "energia_cobrada": 0.21,
           "pct_servicio": 96.61,
           "pct_sin_servicio": 3.39,
-          "interrupcion_programada": 11.0
+          "interrupcion_programada": 11.0,
+          "demanda_mw": 0.927
         },
         "Jun25": {
           "clasificacion": "A",
@@ -5872,7 +6241,8 @@
           "energia_cobrada": 0.21,
           "pct_servicio": 96.29,
           "pct_sin_servicio": 3.71,
-          "interrupcion_programada": 16.0
+          "interrupcion_programada": 16.0,
+          "demanda_mw": 0.861
         }
       },
       "score_pv": 31.8
@@ -5927,7 +6297,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 93.6,
           "pct_sin_servicio": 6.4,
-          "interrupcion_programada": 18.0
+          "interrupcion_programada": 18.0,
+          "demanda_mw": null
         },
         "Abr26": {
           "clasificacion": "D",
@@ -5939,7 +6310,8 @@
           "energia_cobrada": 0.7,
           "pct_servicio": 93.6,
           "pct_sin_servicio": 6.4,
-          "interrupcion_programada": 18.0
+          "interrupcion_programada": 18.0,
+          "demanda_mw": 2.736
         },
         "Mar26": {
           "clasificacion": "D",
@@ -5951,7 +6323,8 @@
           "energia_cobrada": 0.64,
           "pct_servicio": 98.83,
           "pct_sin_servicio": 1.17,
-          "interrupcion_programada": 9.0
+          "interrupcion_programada": 9.0,
+          "demanda_mw": 2.513
         },
         "Feb26": {
           "clasificacion": "D",
@@ -5963,7 +6336,8 @@
           "energia_cobrada": 0.69,
           "pct_servicio": 96.26,
           "pct_sin_servicio": 3.74,
-          "interrupcion_programada": 13.0
+          "interrupcion_programada": 13.0,
+          "demanda_mw": 2.485
         },
         "Ene26": {
           "clasificacion": "D",
@@ -5975,7 +6349,8 @@
           "energia_cobrada": 0.68,
           "pct_servicio": 98.32,
           "pct_sin_servicio": 1.68,
-          "interrupcion_programada": 6.0
+          "interrupcion_programada": 6.0,
+          "demanda_mw": 2.608
         },
         "Dic25": {
           "clasificacion": "D",
@@ -5987,7 +6362,8 @@
           "energia_cobrada": 0.71,
           "pct_servicio": 99.45,
           "pct_sin_servicio": 0.55,
-          "interrupcion_programada": 9.0
+          "interrupcion_programada": 9.0,
+          "demanda_mw": 2.728
         },
         "Nov25": {
           "clasificacion": "D",
@@ -5999,7 +6375,8 @@
           "energia_cobrada": 0.7,
           "pct_servicio": 97.47,
           "pct_sin_servicio": 2.53,
-          "interrupcion_programada": 9.0
+          "interrupcion_programada": 9.0,
+          "demanda_mw": 2.806
         },
         "Oct25": {
           "clasificacion": "D",
@@ -6011,7 +6388,8 @@
           "energia_cobrada": 0.76,
           "pct_servicio": 97.28,
           "pct_sin_servicio": 2.72,
-          "interrupcion_programada": 12.0
+          "interrupcion_programada": 12.0,
+          "demanda_mw": 2.944
         },
         "Sep25": {
           "clasificacion": "D",
@@ -6023,7 +6401,8 @@
           "energia_cobrada": 0.8,
           "pct_servicio": 98.55,
           "pct_sin_servicio": 1.45,
-          "interrupcion_programada": 15.0
+          "interrupcion_programada": 15.0,
+          "demanda_mw": 3.222
         },
         "Ago25": {
           "clasificacion": "D",
@@ -6035,7 +6414,8 @@
           "energia_cobrada": 0.68,
           "pct_servicio": 97.39,
           "pct_sin_servicio": 2.61,
-          "interrupcion_programada": 6.0
+          "interrupcion_programada": 6.0,
+          "demanda_mw": 3.306
         },
         "Jul25": {
           "clasificacion": "D",
@@ -6047,7 +6427,8 @@
           "energia_cobrada": 0.73,
           "pct_servicio": 96.88,
           "pct_sin_servicio": 3.12,
-          "interrupcion_programada": 16.0
+          "interrupcion_programada": 16.0,
+          "demanda_mw": 3.454
         },
         "Jun25": {
           "clasificacion": "B",
@@ -6059,7 +6440,8 @@
           "energia_cobrada": 0.66,
           "pct_servicio": 97.39,
           "pct_sin_servicio": 2.61,
-          "interrupcion_programada": 12.0
+          "interrupcion_programada": 12.0,
+          "demanda_mw": 3.028
         }
       },
       "score_pv": 50.1
@@ -6110,7 +6492,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 100.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 9.0
+          "interrupcion_programada": 9.0,
+          "demanda_mw": null
         },
         "Abr26": {
           "clasificacion": "D",
@@ -6122,7 +6505,8 @@
           "energia_cobrada": 0.7,
           "pct_servicio": 100.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 9.0
+          "interrupcion_programada": 9.0,
+          "demanda_mw": 1.889
         },
         "Mar26": {
           "clasificacion": "D",
@@ -6134,7 +6518,8 @@
           "energia_cobrada": 0.68,
           "pct_servicio": 95.48,
           "pct_sin_servicio": 4.52,
-          "interrupcion_programada": 21.0
+          "interrupcion_programada": 21.0,
+          "demanda_mw": 1.734
         },
         "Feb26": {
           "clasificacion": "D",
@@ -6146,7 +6531,8 @@
           "energia_cobrada": 0.62,
           "pct_servicio": 97.91,
           "pct_sin_servicio": 2.09,
-          "interrupcion_programada": 6.0
+          "interrupcion_programada": 6.0,
+          "demanda_mw": 1.726
         },
         "Ene26": {
           "clasificacion": "D",
@@ -6158,7 +6544,8 @@
           "energia_cobrada": 0.6,
           "pct_servicio": 96.82,
           "pct_sin_servicio": 3.18,
-          "interrupcion_programada": 12.0
+          "interrupcion_programada": 12.0,
+          "demanda_mw": 1.801
         },
         "Dic25": {
           "clasificacion": "D",
@@ -6170,7 +6557,8 @@
           "energia_cobrada": 0.57,
           "pct_servicio": 98.21,
           "pct_sin_servicio": 1.79,
-          "interrupcion_programada": 6.0
+          "interrupcion_programada": 6.0,
+          "demanda_mw": 1.882
         },
         "Nov25": {
           "clasificacion": "D",
@@ -6182,7 +6570,8 @@
           "energia_cobrada": 0.58,
           "pct_servicio": 98.09,
           "pct_sin_servicio": 1.91,
-          "interrupcion_programada": 10.0
+          "interrupcion_programada": 10.0,
+          "demanda_mw": 1.944
         },
         "Oct25": {
           "clasificacion": "D",
@@ -6194,7 +6583,8 @@
           "energia_cobrada": 0.63,
           "pct_servicio": 96.0,
           "pct_sin_servicio": 4.0,
-          "interrupcion_programada": 10.0
+          "interrupcion_programada": 10.0,
+          "demanda_mw": 2.03
         },
         "Sep25": {
           "clasificacion": "D",
@@ -6206,7 +6596,8 @@
           "energia_cobrada": 0.62,
           "pct_servicio": 99.75,
           "pct_sin_servicio": 0.25,
-          "interrupcion_programada": 4.0
+          "interrupcion_programada": 4.0,
+          "demanda_mw": 2.25
         },
         "Ago25": {
           "clasificacion": "D",
@@ -6218,7 +6609,8 @@
           "energia_cobrada": 0.6,
           "pct_servicio": 97.76,
           "pct_sin_servicio": 2.24,
-          "interrupcion_programada": 2.0
+          "interrupcion_programada": 2.0,
+          "demanda_mw": 2.312
         },
         "Jul25": {
           "clasificacion": "D",
@@ -6230,7 +6622,8 @@
           "energia_cobrada": 0.66,
           "pct_servicio": 98.22,
           "pct_sin_servicio": 1.78,
-          "interrupcion_programada": 6.0
+          "interrupcion_programada": 6.0,
+          "demanda_mw": 2.07
         },
         "Jun25": {
           "clasificacion": "B",
@@ -6242,7 +6635,8 @@
           "energia_cobrada": 0.56,
           "pct_servicio": 98.27,
           "pct_sin_servicio": 1.73,
-          "interrupcion_programada": 6.0
+          "interrupcion_programada": 6.0,
+          "demanda_mw": 2.056
         }
       },
       "score_pv": 39.9
@@ -6324,7 +6718,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 97.16,
           "pct_sin_servicio": 2.84,
-          "interrupcion_programada": 11.0
+          "interrupcion_programada": 11.0,
+          "demanda_mw": null
         },
         "Abr26": {
           "clasificacion": "D",
@@ -6336,7 +6731,8 @@
           "energia_cobrada": 0.6,
           "pct_servicio": 97.16,
           "pct_sin_servicio": 2.84,
-          "interrupcion_programada": 11.0
+          "interrupcion_programada": 11.0,
+          "demanda_mw": 2.194
         },
         "Mar26": {
           "clasificacion": "D",
@@ -6348,7 +6744,8 @@
           "energia_cobrada": 0.65,
           "pct_servicio": 98.47,
           "pct_sin_servicio": 1.53,
-          "interrupcion_programada": 7.0
+          "interrupcion_programada": 7.0,
+          "demanda_mw": 2.03
         },
         "Feb26": {
           "clasificacion": "D",
@@ -6360,7 +6757,8 @@
           "energia_cobrada": 0.54,
           "pct_servicio": 99.15,
           "pct_sin_servicio": 0.85,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": 2.068
         },
         "Ene26": {
           "clasificacion": "D",
@@ -6372,7 +6770,8 @@
           "energia_cobrada": 0.58,
           "pct_servicio": 99.1,
           "pct_sin_servicio": 0.9,
-          "interrupcion_programada": 3.0
+          "interrupcion_programada": 3.0,
+          "demanda_mw": 2.07
         },
         "Dic25": {
           "clasificacion": "D",
@@ -6384,7 +6783,8 @@
           "energia_cobrada": 0.53,
           "pct_servicio": 97.94,
           "pct_sin_servicio": 2.06,
-          "interrupcion_programada": 12.0
+          "interrupcion_programada": 12.0,
+          "demanda_mw": 2.204
         },
         "Nov25": {
           "clasificacion": "D",
@@ -6396,7 +6796,8 @@
           "energia_cobrada": 0.56,
           "pct_servicio": 95.12,
           "pct_sin_servicio": 4.88,
-          "interrupcion_programada": 16.0
+          "interrupcion_programada": 16.0,
+          "demanda_mw": 2.278
         },
         "Oct25": {
           "clasificacion": "D",
@@ -6408,7 +6809,8 @@
           "energia_cobrada": 0.62,
           "pct_servicio": 96.57,
           "pct_sin_servicio": 3.43,
-          "interrupcion_programada": 15.0
+          "interrupcion_programada": 15.0,
+          "demanda_mw": 2.473
         },
         "Sep25": {
           "clasificacion": "D",
@@ -6420,7 +6822,8 @@
           "energia_cobrada": 0.61,
           "pct_servicio": 98.25,
           "pct_sin_servicio": 1.75,
-          "interrupcion_programada": 20.0
+          "interrupcion_programada": 20.0,
+          "demanda_mw": 2.681
         },
         "Ago25": {
           "clasificacion": "D",
@@ -6432,7 +6835,8 @@
           "energia_cobrada": 0.57,
           "pct_servicio": 97.38,
           "pct_sin_servicio": 2.62,
-          "interrupcion_programada": 8.0
+          "interrupcion_programada": 8.0,
+          "demanda_mw": 2.769
         },
         "Jul25": {
           "clasificacion": "D",
@@ -6444,7 +6848,8 @@
           "energia_cobrada": 0.57,
           "pct_servicio": 97.45,
           "pct_sin_servicio": 2.55,
-          "interrupcion_programada": 10.0
+          "interrupcion_programada": 10.0,
+          "demanda_mw": 2.661
         },
         "Jun25": {
           "clasificacion": "B",
@@ -6456,7 +6861,8 @@
           "energia_cobrada": 0.61,
           "pct_servicio": 96.92,
           "pct_sin_servicio": 3.08,
-          "interrupcion_programada": 12.0
+          "interrupcion_programada": 12.0,
+          "demanda_mw": 2.458
         }
       },
       "score_pv": 43.6
@@ -6554,7 +6960,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 100.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 5.0
+          "interrupcion_programada": 5.0,
+          "demanda_mw": null
         },
         "Abr26": {
           "clasificacion": "D",
@@ -6566,7 +6973,8 @@
           "energia_cobrada": 0.04,
           "pct_servicio": 100.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 5.0
+          "interrupcion_programada": 5.0,
+          "demanda_mw": 0.319
         },
         "Mar26": {
           "clasificacion": "D",
@@ -6578,7 +6986,8 @@
           "energia_cobrada": 0.02,
           "pct_servicio": 100.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": 0.323
         },
         "Feb26": {
           "clasificacion": "D",
@@ -6590,7 +6999,8 @@
           "energia_cobrada": 0.02,
           "pct_servicio": 100.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": 0.402
         },
         "Ene26": {
           "clasificacion": "D",
@@ -6602,7 +7012,8 @@
           "energia_cobrada": 0.02,
           "pct_servicio": 100.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": 0.403
         },
         "Dic25": {
           "clasificacion": "D",
@@ -6614,7 +7025,8 @@
           "energia_cobrada": 0.01,
           "pct_servicio": 99.0,
           "pct_sin_servicio": 1.0,
-          "interrupcion_programada": 5.0
+          "interrupcion_programada": 5.0,
+          "demanda_mw": 0.43
         },
         "Nov25": {
           "clasificacion": "D",
@@ -6626,7 +7038,8 @@
           "energia_cobrada": 0.02,
           "pct_servicio": 98.82,
           "pct_sin_servicio": 1.18,
-          "interrupcion_programada": 5.0
+          "interrupcion_programada": 5.0,
+          "demanda_mw": 0.431
         },
         "Oct25": {
           "clasificacion": "D",
@@ -6638,7 +7051,8 @@
           "energia_cobrada": 0.02,
           "pct_servicio": 97.29,
           "pct_sin_servicio": 2.71,
-          "interrupcion_programada": 5.0
+          "interrupcion_programada": 5.0,
+          "demanda_mw": 0.349
         },
         "Sep25": {
           "clasificacion": "D",
@@ -6650,7 +7064,8 @@
           "energia_cobrada": 0.01,
           "pct_servicio": 99.65,
           "pct_sin_servicio": 0.35,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": 0.431
         },
         "Ago25": {
           "clasificacion": "D",
@@ -6662,7 +7077,8 @@
           "energia_cobrada": 0.01,
           "pct_servicio": 100.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 4.0
+          "interrupcion_programada": 4.0,
+          "demanda_mw": 0.484
         },
         "Jul25": {
           "clasificacion": "D",
@@ -6674,7 +7090,8 @@
           "energia_cobrada": 0.01,
           "pct_servicio": 99.47,
           "pct_sin_servicio": 0.53,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": 0.43
         },
         "Jun25": {
           "clasificacion": "D",
@@ -6686,7 +7103,8 @@
           "energia_cobrada": 0.01,
           "pct_servicio": 98.36,
           "pct_sin_servicio": 1.64,
-          "interrupcion_programada": 6.0
+          "interrupcion_programada": 6.0,
+          "demanda_mw": 0.403
         }
       },
       "score_pv": null
@@ -6739,7 +7157,8 @@
           "energia_cobrada": 0.06,
           "pct_servicio": 75.69,
           "pct_sin_servicio": 24.31,
-          "interrupcion_programada": 266.0
+          "interrupcion_programada": 266.0,
+          "demanda_mw": 0.306
         },
         "Oct16": {
           "clasificacion": "D",
@@ -6751,7 +7170,8 @@
           "energia_cobrada": 0.06,
           "pct_servicio": 87.66,
           "pct_sin_servicio": 12.34,
-          "interrupcion_programada": 265.99
+          "interrupcion_programada": 265.99,
+          "demanda_mw": 0.336
         },
         "Sep16": {
           "clasificacion": "D",
@@ -6763,7 +7183,8 @@
           "energia_cobrada": 0.07,
           "pct_servicio": 63.53,
           "pct_sin_servicio": 36.47,
-          "interrupcion_programada": 265.0
+          "interrupcion_programada": 265.0,
+          "demanda_mw": 0.417
         },
         "Ago16": {
           "clasificacion": "D",
@@ -6775,7 +7196,8 @@
           "energia_cobrada": 0.07,
           "pct_servicio": 71.84,
           "pct_sin_servicio": 28.16,
-          "interrupcion_programada": 261.0
+          "interrupcion_programada": 261.0,
+          "demanda_mw": 0.403
         },
         "Jul16": {
           "clasificacion": "D",
@@ -6787,7 +7209,8 @@
           "energia_cobrada": 0.07,
           "pct_servicio": 100.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 263.0
+          "interrupcion_programada": 263.0,
+          "demanda_mw": 0.43
         },
         "Jun16": {
           "clasificacion": "D",
@@ -6799,7 +7222,8 @@
           "energia_cobrada": 0.05,
           "pct_servicio": 100.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 213.0
+          "interrupcion_programada": 213.0,
+          "demanda_mw": 0.417
         },
         "May16": {
           "clasificacion": "D",
@@ -6811,7 +7235,8 @@
           "energia_cobrada": 0.02,
           "pct_servicio": 90.58,
           "pct_sin_servicio": 9.42,
-          "interrupcion_programada": 83.0
+          "interrupcion_programada": 83.0,
+          "demanda_mw": 0.403
         },
         "Abr16": {
           "clasificacion": "D",
@@ -6823,7 +7248,8 @@
           "energia_cobrada": 0.02,
           "pct_servicio": 60.97,
           "pct_sin_servicio": 39.03,
-          "interrupcion_programada": 280.99
+          "interrupcion_programada": 280.99,
+          "demanda_mw": 0.361
         },
         "Mar16": {
           "clasificacion": "D",
@@ -6835,7 +7261,8 @@
           "energia_cobrada": 0.02,
           "pct_servicio": 56.92,
           "pct_sin_servicio": 43.08,
-          "interrupcion_programada": 282.0
+          "interrupcion_programada": 282.0,
+          "demanda_mw": 0.349
         },
         "Feb16": {
           "clasificacion": "D",
@@ -6847,7 +7274,8 @@
           "energia_cobrada": 0.02,
           "pct_servicio": 61.19,
           "pct_sin_servicio": 38.81,
-          "interrupcion_programada": 266.99
+          "interrupcion_programada": 266.99,
+          "demanda_mw": 0.359
         },
         "Ene16": {
           "clasificacion": "D",
@@ -6859,7 +7287,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 62.21,
           "pct_sin_servicio": 37.79,
-          "interrupcion_programada": 282.0
+          "interrupcion_programada": 282.0,
+          "demanda_mw": null
         },
         "Dic15": {
           "clasificacion": "D",
@@ -6871,7 +7300,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 57.23,
           "pct_sin_servicio": 42.77,
-          "interrupcion_programada": 302.0
+          "interrupcion_programada": 302.0,
+          "demanda_mw": null
         }
       },
       "score_pv": 34.4
@@ -6945,7 +7375,8 @@
           "energia_cobrada": 0.05,
           "pct_servicio": 99.69,
           "pct_sin_servicio": 0.31,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": 0.188
         },
         "Sep21": {
           "clasificacion": "D",
@@ -6957,7 +7388,8 @@
           "energia_cobrada": 0.04,
           "pct_servicio": 99.06,
           "pct_sin_servicio": 0.94,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": 0.222
         },
         "Ago21": {
           "clasificacion": "D",
@@ -6969,7 +7401,8 @@
           "energia_cobrada": 0.04,
           "pct_servicio": 99.62,
           "pct_sin_servicio": 0.38,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": 0.202
         },
         "Jul21": {
           "clasificacion": "D",
@@ -6981,7 +7414,8 @@
           "energia_cobrada": 0.04,
           "pct_servicio": 95.23,
           "pct_sin_servicio": 4.77,
-          "interrupcion_programada": 36.0
+          "interrupcion_programada": 36.0,
+          "demanda_mw": 0.188
         },
         "Jun21": {
           "clasificacion": "D",
@@ -6993,7 +7427,8 @@
           "energia_cobrada": 0.04,
           "pct_servicio": 99.8,
           "pct_sin_servicio": 0.2,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": 0.208
         },
         "May21": {
           "clasificacion": "D",
@@ -7005,7 +7440,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 99.76,
           "pct_sin_servicio": 0.24,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         },
         "Abr21": {
           "clasificacion": "D",
@@ -7017,7 +7453,8 @@
           "energia_cobrada": 0.0,
           "pct_servicio": 99.75,
           "pct_sin_servicio": 0.25,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": null
         },
         "Mar21": {
           "clasificacion": "D",
@@ -7029,7 +7466,8 @@
           "energia_cobrada": 0.05,
           "pct_servicio": 99.99,
           "pct_sin_servicio": 0.01,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": 0.202
         },
         "Feb21": {
           "clasificacion": "D",
@@ -7041,7 +7479,8 @@
           "energia_cobrada": 0.03,
           "pct_servicio": 98.91,
           "pct_sin_servicio": 1.09,
-          "interrupcion_programada": 0.0
+          "interrupcion_programada": 0.0,
+          "demanda_mw": 0.238
         },
         "Ene21": {
           "clasificacion": "D",
@@ -7053,7 +7492,8 @@
           "energia_cobrada": 0.05,
           "pct_servicio": 98.6,
           "pct_sin_servicio": 1.4,
-          "interrupcion_programada": 11.0
+          "interrupcion_programada": 11.0,
+          "demanda_mw": 0.444
         },
         "Dic20": {
           "clasificacion": "D",
@@ -7065,7 +7505,8 @@
           "energia_cobrada": 0.05,
           "pct_servicio": 100.0,
           "pct_sin_servicio": 0.0,
-          "interrupcion_programada": 4.0
+          "interrupcion_programada": 4.0,
+          "demanda_mw": 0.43
         },
         "Nov20": {
           "clasificacion": "D",
@@ -7077,7 +7518,8 @@
           "energia_cobrada": 0.09,
           "pct_servicio": 86.96,
           "pct_sin_servicio": 13.04,
-          "interrupcion_programada": 48.0
+          "interrupcion_programada": 48.0,
+          "demanda_mw": 0.5
         }
       },
       "score_pv": 26.9

@@ -7,6 +7,7 @@ const YLORRD = ['#ffffcc','#ffeda0','#fed976','#feb24c','#fd8d3c',
 
 const METRICS = {
   energia_suministrada: { label: 'Energia suministrada (GWh)', redHigh: true,  fmt: v => v.toFixed(2) + ' GWh' },
+  demanda_mw:           { label: 'Demanda promedio (MW)',      redHigh: true,  fmt: v => v.toFixed(2) + ' MW' },
   score_pv:             { label: 'Score de idoneidad PV',      redHigh: true,  fmt: v => v.toFixed(0) },
   pct_perdida:          { label: '% Perdida',                  redHigh: true,  fmt: v => v.toFixed(1) + '%' },
   pct_servicio:         { label: '% Servicio',                 redHigh: false, fmt: v => v.toFixed(1) + '%' },
@@ -158,6 +159,7 @@ function popupHtml(c) {
       row('Clasificacion', r.clasificacion || '-') +
       row('Clientes', r.clientes == null ? '-' : r.clientes.toLocaleString('es')) +
       row('Energia suministrada', gwh(r.energia_suministrada)) +
+      row('Demanda promedio', r.demanda_mw == null ? '-' : r.demanda_mw.toFixed(2) + ' MW') +
       row('Energia facturada', gwh(r.energia_facturada)) +
       row('% Perdida', pct(r.pct_perdida)) +
       row('% Cobranza', pct(r.pct_cobranza)) +
@@ -244,7 +246,7 @@ function renderRanking(circuits) {
       '<div><div class="rank-id">' + c.id +
         (c.reciente ? '' : ' <span class="badge-old">' + (c.ref_anio || '?') + '</span>') +
         '</div><div class="rank-sub">' + c.municipio + ' &middot; ' +
-        ((r.energia_suministrada || 0).toFixed(2)) + ' GWh &middot; ' +
+        ((r.demanda_mw || 0).toFixed(2)) + ' MW &middot; ' +
         (r.pct_perdida == null ? '-' : r.pct_perdida.toFixed(0) + '% perd') + '</div></div>' +
       '<div class="rank-score" style="background:' + scoreColor(c.score_pv) + '">' +
         c.score_pv.toFixed(0) + '</div>';
